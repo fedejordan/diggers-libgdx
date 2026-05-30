@@ -1,0 +1,84 @@
+# ---------- Gradle ----------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ---------- Java ----------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ---------- Eclipse ----------
+.classpath
+.project
+.settings/
+bin/
+.metadata/
+.factorypath
+
+# ---------- VS Code ----------
+.vscode/
+
+# ---------- NetBeans ----------
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---------- Windows ----------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------- Linux ----------
+*~
+.fuse_hidden*
+.Trash-*
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Local environment / secrets ----------
+.env
+.env.local
+local.properties
+
+# ---------- Android signing ----------
+# Never commit the keystore or its credentials. Use
+# keystore.properties.template as a reference.
+android/keystore.properties
+android/keystore.jks
+android/*.keystore
+android/libs/
+
+# ---------- Xcode / iOS ----------
+# User-specific Xcode state should never be committed.
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+DerivedData/
+ios/robovm-build/

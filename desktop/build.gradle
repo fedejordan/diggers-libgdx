@@ -1,0 +1,25 @@
+sourceSets.main.java.srcDirs = ['src/main/java']
+sourceSets.main.resources.srcDirs = ['src/main/resources']
+
+task run(type: JavaExec, dependsOn: jar) {
+    mainClass = 'com.mhatxotic.diggers.desktop.DesktopLauncher'
+    classpath = files(jar.archiveFile, configurations.runtimeClasspath)
+    workingDir = file('src/main/resources')
+    // Required on macOS for GLFW/LWJGL3
+    if (System.getProperty('os.name').toLowerCase().contains('mac')) {
+        jvmArgs '-XstartOnFirstThread'
+    }
+}
+
+jar {
+    archiveFileName = "${appName}-${archiveVersion.get()}.jar"
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    manifest {
+        attributes 'Main-Class': 'com.mhatxotic.diggers.desktop.DesktopLauncher'
+    }
+    dependsOn configurations.runtimeClasspath
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    from(sourceSets.main.output)
+}

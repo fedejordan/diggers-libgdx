@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown by the system while the activity starts up, before libGDX takes
+     over the surface. Plain black with the launcher icon centred so the
+     transition into the title screen feels intentional instead of "blank
+     window into game". -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/black" />
+    <item
+        android:gravity="center"
+        android:drawable="@mipmap/ic_launcher" />
+</layer-list>

@@ -1,0 +1,654 @@
+=PAGE 1=
+DAS BUCH VON ZARG
+
+Dieses Buch enthält Informationen über die meisten Merkmale des Planeten Zarg und ist unerläßlich für alle, die auf dem Planeten Bergbau betreiben möchten. Anhand der Kapitelüberschriften sind die Informationen rasch zugänglich. Um die gewünschte Auskunft zu erhalten, klicken Sie einfach auf die betreffende Kapitelüberschrift, und der gewählte Bildschirm wird eingeblendet. Am linken Rand des Buches befindet sich eine Tastenreihe, mit der Sie einen beliebigen Bildschirm aufrufen können.
+
+=PAGE 2=
+KAPITELÜBERSCHRIFTEN
+
+ZU DIESEM BUCH
+STARTEN VON DIGGERS (DAS BÜRO DES VERWALTERS)
+DER PLANET ZARG
+BESCHREIBUNG DER STÄMME
+ZONENBESCHREIBUNGEN
+FLORA UND FAUNA
+DER BERGBAULADEN
+ARTIKEL FÜR DEN BERGBAU
+DIE ZARGONISCHE BANK
+DIE ZARGONISCHE BÖRSE
+DIE GESCHICHTE DER ZAGONNISCHEN MINEN
+
+=PAGE 3=
+ZU DIESEM BUCH
+
+Die Benutzung des Buches von Zarg ist ganz einfach. Das Buch bedient sich einer supermodernen Substanz namens TNT, um seine Seiten anzuzeigen (s. TNT). Das Buch braucht daher nur das Deckblatt, ein Blatt TNT und den Steuerungsmechanismus für TNT (drei geschliffene Smaragde im Buchrücken) zu enthalten.
+Mit dem obersten Smaragd wird der Leser zur Indexseite zurückgebracht.
+Mit dem zweiten Smaragd wird der Leser auf die nächste Seite gebracht.
+Mit dem dritten Smaragd wird der Leser auf die vorherige Seite zurückgebracht.
+
+=PAGE 4=
+Durch einen einfachen Druck auf die betreffende Taste gelangt der Leser auf die gewünschte Seite Um ein Kapitel auszuwählen, auf die Überschrift des gewünschten Kapitels zeigen. Der Leser wird dadurch automatisch zur ersten Seite des betreffenden Kapitels gebracht.
+
+T.N.T.
+
+Das Buch von Zarg besteht aus einer bemerkenswerten papierähnlichen Substanz namens TNT (Texturierte Neuraltransistoren). Das Herstellungsverfahren dieses Papiers ist so furchtbar kompliziert, daß nur die dreihirnigen Sloags, die das "Große Zentrum der tausend...
+
+=PAGE 5=
+...knisternden Intellekte" auf dem Planeten Cerebralis bewohnen, es vollständig verstehen können. Wir wollen daher eine Erklärung erst gar nicht versuchen. Beschränken wir uns auf die Aussage, daß TNT eine beeindruckende, manche würden sogar sagen revolutionäre (doch natürlich finden sich immer ein paar zu solchen Aussagen bereite Leute - normalerweise mit verdächtigem Haarwuchs im Gesicht und einer schlecht aufgenommenen Demo-Kassette in der Tasche) Wirkung auf alle Arten von Büchern hat.
+
+TNT weist die drei folgenden Merkmale auf:
+A. Ein Blatt TNT kann eine unbeschränkte Anzahl Wörter enthalten, wodurch die Dicke von Büchern auf...
+
+=PAGE 6=
+...eine Seite reduziert wird.
+B. Wenn ein Leser ein Blatt TNT berührt, untersucht dieses sein Gehirn um seine Sprech - und Lesemuster festzustellen. Nach einer Tausendstelsekunde erscheint dann der Text in der Lieblingssprache des Lesers.
+C. Wenn Zeichner für die Illustrationen auf einer TNT
+- Seite eine besondere Tinte verwenden, bewegt sich die Illustration beim Aufschlagen der Seite.
+Eine ausgesprochen faszinierende Angelegenheit. Die Ergebnisse einer Umfrage über Leserreaktionen auf TNT sind ebenfalls sehr interessant:
+"Neumodischer Quatsch. Die blöden Bilder bewegen sich dauernd im Zeug herum. Da lob' ich mir meine Feder und Tinte!"
+
+=PAGE 7=
+"Das ist echt stark ... reuolutionär. Ich singe übrigens in einer Band. Möchten Sie sich eine Aufnahme unserer Musik anhören?"
+
+=PAGE 8=
+STARTEN VON DIGGERS
+
+DAS BÜRO DES VERWALTERS
+
+Jedesmal, wenn Sie ein neues Spiel beginnen oder eine Ebene oder ein bestehendes Spiel beenden, werden Sie zum Büro des Verwalters zurückgebracht. Der Verwalter fordert Sie zur Wahl einer Ebene auf, in der Sie entweder mit den Grabungen beginnen oder mit erfolgreichen Grabungen fortfahren können.
+Bevor Sie beginnen, sollten Sie die Kapitel zu den verschiedenen Arten von Landschaftszonen, auf die Sie später im Buch stoßen könnten, durchlesen. Dies wird Ihnen bei der Planung Ihrer Bewegungen auf dem Planeten helfen.
+
+=PAGE 9=
+Nach der erfolgreichen Beendigung einer Zone, entweder finanziell oder durch vollständiges Ausmerzen aller Feinde, wird in der betreffenden Zone eine Siegesflagge gehißt. Nach der Wahl der gewünschten Zone werden Sie zum Büro des Verwalters zurückgebracht. Wenn Sie ein neues Spiel beginnen, fordert er Sie dazu auf, einen Schatzgräberstamm, in den Sie Ihr Geld investieren können, zu wählen.
+Jeder stamm verfügt über besondere Merkmale, Ziele, Stärken und Schwächen. (Siehe das Kapitel STÄMME weiter hinten im Buch.) Es empfiehlt sich, vor dem Treffen einer Wahl die Stammesbeschreibungen genau durchzulesen, da Sie im ganzen Spiel mit demselben Stamm arbeiten müssen.
+
+=PAGE 10=
+Im Stammesauswahlbereich erscheint eine Zusammenfassung der Merkmale jedes Stammes. Die Buchseite mit Skizze und Informationen wird durch Klicken in die rechte Ecke der Seite umgeblättert. Sie können den betreffenden Stamm auswählen, indem Sie auf eine beliebige Stelle auf der Seite klicken. Wenn Sie Ihre Wahl getroffen haben, können Sie mit dem Spiel beginnen.
+
+DIE BANK
+
+Die linke Tür auf dem Flur des Handelszentrums von Zarg. Den Banktransaktionen und der Börse von Zarg sind weiter hinten in diesem Buch eigene Kapitel gewidmet. Es folgt hier eine kurze Beschreibung zur Benutzung des Systems.
+
+=PAGE 11=
+Wenn Sie bei den Grabungen wertvolle Edelsteine oder Mineralien finden, können Sie diese an die Bank verkaufen. Durch Auswählen des Heimsymbols (siehe weiter hinten) werden Sie ins Handelszentrum von Zarg zurückgebracht.
+Beim Betreten der Bank sehen Sie auf den Anzeigebildschirmen oberhalb der Fenster der einzelnen Kassierer eine Aufstellung der Mineralien und Edelsteine, mit denen sie handeln. Wenn sie solche Mineralien oder Edelsteine besitzen, können Sie den Kassierer nach dem Preis fragen, zu dem er diese zur Zeit ankauft. Sind Sie mit dem Preis einverstanden. können Sie die Enesteine verkaufen; der Erlös wird Ihrem Kassenkonto hinzugefügt.
+
+=PAGE 12=
+Wenn Ihnen der Preis nicht gefällt oder die Kassierer nicht mit den Mineralien handeln, über die Sie verfügen, können Sie die Bank verlassen und später zurückkehren, um zu sehen, ob der Preis sich verbessert hat oder Ihre Edelsteine jetzt gehandelt werden.
+
+LADEN & SPEICHERN
+
+Zwischen Zonen, wenn Sie vor dem Schreibtisch des Verwalters stehen, können Sie Ihr Spiel speichern oder ein bereits bestehendes Spiel laden. Wählen Sie den Ablagekorb, um die entsprechenden Optionen aurzurufen.
+
+=PAGE 13=
+STEUERSYMBOLE
+
+
+Bewegen der Spielfigur
+
+Graben
+
+Nach Hause zurückkehren                (nur verfügbar im 
+¶                                                                 Basislager)
+Warten
+
+Suchen
+
+Teleportieren
+
+=PAGE 14=
+Hochspringen
+
+Nach rechts gehen
+
+Warten
+
+Nach links laufen
+
+STOP
+
+Nach rechts laufen
+
+Zurück zum Hauptmenü
+
+Nach links gehen
+
+=PAGE 15=
+
+Grabungsrichtungen
+
+
+Aufheben
+
+
+Niederlegen und Inventar
+
+
+Suchen
+
+
+Zwischen Teleport-Polen umschalten
+
+=PAGE 16=
+                                     STEUERFELD
+Kassenkonto                Gesammelte Edelsteine
+
+
+
+¶                    Ausdauer             Wer gewinnt
+¶                                (Grüne Fahne ist Computer-Spieler
+¶                                         Rosa Fahne sind Sie)
+Verfassung der einzelnen Schatzgräber
+Gefährdet OK Beschäftigt Gelangweilt Tot
+¶                                    ¶                       Status   Electronishes
+¶                                                                        ¶                 Buch
+
+
+Gewählter Schatzgräber      Auswahl der       Standorte
+¶                                                   Maschine
+
+=PAGE 17=
+DER PLANET ZARG
+
+Der Reichtum an Bodenschätzen auf diesem Planeten ist legendär. Unter seiner Oberfläche können zahllose Mineralien und Erze, darunter Diamanten, Rubine, Smaragde und Gold, gefunden werden, doch die starke vulkanische Tätigkeit, die diese Reichtümer hervorgebracht hat, schuf gleichzeitig eine Vielzahl an Gefahren. Daher ist der Bergbau auf Zarg mit großen Schwierigkeiten verbunden. Tausende von Schatzgräbern ließen sich in der Vergangenheit von Raumkarten mit der Aufschrift 'Hier sind Schätze vergraben' ins Verderben locken.
+
+=PAGE 18=
+Eine weitere Gefahr für die Arbeiter stellten die Kämpfe zwischen rivalisierenden Schatzgräberstämmen und die auf dem Planeten allgemein verbreitete Gesetzlosigkeit dar. Ferner war durch zuviele unüberwachte Grabungen die unterirdische Stabilität des Planeten gefährdet, und riesige Risse in der Erdoberfläche tauchten ohne Vorwarnung auf.
+Die Regierung des Planeten beschloß, Maßnahmen zur Eindämmung dieser Probleme zu ergreifen. Die erste Maßnahme war die Beschränkung der erlaubten Grabungszeit auf einen Monat im Jahr. Dieser Monat beginnt am glorreichen 412. Während der übrigen 17 Monate des Jahres sind Grabungen verboten.
+
+=PAGE 19=
+Zusätzlich zur Regel des glorreichen 412. hat die Regierung eine Reihe von Standardvorschriften für den Grabungsprozeß herausgegeben:
+
+1. Die Zahl der zum Graben auf dem Planeten autorisierten Schatzgräberstämme ist auf fünf beschränkt.
+2. Jede Grabung muß im Mineralien-Handelszentrum von Zarg registriert werden.
+3. Alle ausgegrabenen Mineralien müssen bei der Bank von Zarg gegen Bargeld eingetauscht werden.
+4. Damit ein gesunder Wettkampfgeist bewahrt bleibt, dürfen in jedem Gebiet des Planeten zwei Schatzgräberstämme Grabungen vornehmen.
+
+=PAGE 20=
+BESCHREIBUNG DER STÄMME
+
+DIE HABICH...
+
+Ein geheimnisvoller Stamm, dessen
+Mitglieder sehr intelligent sein sollen und
+ein spezielles Telepol-Transportmittel
+entwickelt haben. Die in Kutten
+gekleideten Habich sind der schwächste
+Stamm. Obschon sie oft noch lange
+weitergraben könnten, sind sie sehr ungeduldig, und es wird ihnen schnell langweilig beim Graben. Sie ziehen es vor, von anderen ausgegrabene Wertgegenstände zu klauen.
+
+=PAGE 21=
+Die Habich sind ein mystischer Orden, der an den Gott hoher Humbug glaubt. Dieser hochehrwürdige Vater hat erlassen, daß seine Gefolosleute in seinem Namen einen riesigen, mit Gold und Edelsteinen besetzten Tempelkomplex errichten sollen. Die Habich haben zwar der Durchführung dieses Auftrags begonnen, doch geht ihnen langsam das Geld aus. Sie müssen daher so viele Wertgegenstände wie möglich ausgraben, um den Tempel fertigzustellen und die galaktischen Geldeinträger, jene baseballschlägerschwingenden Muskelprotze, zu bezahlen.
+
+=PAGE 22=
+Die Habich leben in einer äußerst seltsamen Zeitstruktur. Sie lassen zu allen möglichen und unmöglichen Zeiten alles fallen, um einen Kreis zu bilden und ihren hohen Herrn Humbug anzubeten. Sie sind schnell verärgert, wenn ihre Grabungspläne nicht von Erfolg gekrönt sind, und bitten ihren Gebieter kniend um Vergebung, wenn sie nicht regelmäßig Wertgegenstände ausgraben.
+
+=PAGE 23=
+DIE GRABLINGE...
+
+Besitzen die idealen Qualitäten für
+den Bergbau. Sie graben sehr schnell
+und können stundenlang ohne
+Unterbrechung arbeiten. Da sie so
+klein sind, verfügen sie über große
+Mobilität innerhalb der Minen.
+Sie können sich in engste Risse und Felsspalten zwängen und in Gängen mit niedrigen Decken arbeiten. Obschon sie stark sind, ist ihre kämpferische Begabung gering. Die Stieger haben kaum Schwierigkeiten, sie zu besiegen.
+
+=PAGE 24=
+Die einzige Schwäche der Grablinge ist das teuflisch starke Getränk Grok. Obschon diese Flüssigkeit von manchen als "ekelerregendes Gebräu, das schlimmer stinkt als der Atem des feuerspeienden Skabrosaurus aus den schwindelerregenden Schleimschlämmen von Schwefelingen" und "nützlicher als Verteidigungsschild gegen den Thermonuklearkrieg denn als Getränk" beschrieben wird, können sich die Grablinge daran nicht satt trinken.
+
+=PAGE 25=
+Leider brauchen die Grablinge dauernd Geld, da die zum Brauen von Grok erforderlichen Zutaten (die zu scheußlich sind, um hier im Einzelnen beschrieben zu werden) ein Vermögen kosten. Ihr großes Ziel ist es, genügend Geld zum Bau einer eigenen Brauerei anzuhäufen. Aufgrund der unangenehmen Nebeneffekte, die beim Brauen des Getränks entstehen, müssen Sie jedoch zuerst einen eigenen verlassenen Planeten kaufen, auf dem sie die Brauerei ansiedeln können.
+
+=PAGE 26=
+DIE STIEGER...
+
+Dieser kriegerische Stamm setzt sich
+aus harten Kerlen zusammen. Wie ihr
+Name andeutet, begannen sie ihre Suche
+nach Reichtum in Steinbrüchen, bevor
+sie sich weiter im Planeteninnern auf den Bergbau verlegten.
+
+Die Stieger sind der stärkste aller Stämme und gleichzeitig Fachleute im Sabotieren und Sprengen. Sie haben sich jedoch noch nicht so ganz an die zusammengepferchten unterirdischen Verhältnisse gewöhnt, sind daher sehr langsam beim Graben und werden schnell müde. Sie sind äußerst und geduldig, doch es mangelt ihnen an Eigeninitiative.
+
+=PAGE 27=
+Die Stieger sind total pleite, da sie vor kurzem von einem Gebrauchtwaffenhändler übers Ohr gehauen wurden. Ihr Traum ist es, ein befestigtes Lager zu errichten, in dem sie sicher und ungestört von ihren Feinden ihre Waffenfertigkeit und Grabfähigkeiten üben konnen.
+
+=PAGE 28=
+DIE F'TARGS...
+
+Die Mitglieder dieses widerstandsfähigen
+Schatzgräberstammes sind sehr neugierig
+sowie leidenschaftliche Schrottsammler.
+Sie verspüren den unauffhörlichen Drang,
+aus dem gesammelten Schrott etwas zu
+bauen. Als Ergebnis davon sehen ihre Bauten
+und Geräte aus, als ob sie aus allem möglichen
+Zeug zusammengezimmert wären.
+
+=PAGE 29=
+Die F'Targs sind die zweitschnellsten Schatzgräber. Sie sind etwas langsamer als die Grablinge, doch können sie viel länger graben als die anderen. Das Graben macht Ihnen spaß, doch sie lassen sich leicht durch Gegenstände ablenken, die ihnen gefallen. Ihr Sammelinstinkt bringt sie außerhalb der Bergwerke oft in Schwierigkeiten. Sie sind weder sehr aggressiv, noch gute Kämpfer, doch wenn sie verletzt werden, heilen ihre Wunden doppelt so schnell wie die aller anderen Schatzgräber.
+
+=PAGE 30=
+Der sehnlichste Wunsch der F'Targs ist es, genügend Geld anzuhäufen, um ihr geplantes Museum der metallenen Meisterwerke (dem eine bösartige Seele den unfreundlichen Spitznamen "Schrotthaufen" verlieh) zu bauen. Darin wollen sie zeitlosen Schrott und besonders interessante Blechskulpturen ausstellen.
+
+=PAGE 31=
+DIE FLIMMERER...
+
+Von disem schüchternen und friedliebenden Stamm, dessen Mitglieder spurlos von der Planetenoberfläche verschwunden sind, ist nur wenig übriggeblieben. Die Flimmerer, die als die besten Schatzgräber von allen galten, sollen sich während einer besonders intensiven Grabsaison so erschöpft haben, daß sie ihre ganze Freude am Graben verloren. Nach einem letzten Besuch auf der Bank von Zarg, wo sie auf all ihre weltlichen Besitztümer verzichteten und ihre Güter auf den Schaltertisch warfen - was eine Diamantenkaufpanik verursachte, die den galaktischen Markt erschütterte - machten sie sich in die Ferne auf ... und verschwanden.
+
+=PAGE 32=
+Wo sich die Flimmerer heute aufhalten weiß niemand, obschon man sich in alten Schatzgräberlegenden erzählt, einige Leute hätten flüchtige Blicke auf schüchterne Wesen, die wie Flimmerer aussahen, erhascht. Die meisten dieser Geschichten wurden auf übermäßigen Grokkonsum zurückgeführt, doch das Gerücht bleibt weiterhin bestehen, daß irgenwo weit entfernt von hier in den Tiefen unterirdischen Höhlen des Planeten die Nachkommen dieser Schatzgräber ihr Dasein fristen.
+Halten sie also beim Graben die Augen offen. Wer weiß, vielleicht ist jener flüchtige Schatten, der in einem dunklen Gang an Ihnen vorbeihuschte, in Wahrheit ein flimmerer?
+
+=PAGE 33=
+BESCHREIBUNG DER STAMMESMERKMALE
+
+Ausdauer                                        Aggressivität
+
+Stärke                                           Besondere Fähigkeiten
+
+Geduld                                            Teleportfähigkeit
+¶                                                          (nur Habich)
+Grabgeschwindigkeit
+
+Intelligenz                                     Doppelte
+¶                                               Heilungsgeschwindigkeit
+¶                                                      (nur f'Targs)
+
+=PAGE 34=
+ZONENBESCHREIBUNGEN
+
+Grasland: Ein flaches, von Flüssen durchzogenes Savannengebiet. Unter der Erdoberfläche befinden sich weitere Flüsse, Höhlen und einige undurchdringliche Felsen. Unter den jüngsten Funden befanden sich die versteinerten Überreste riesiger Geschöpfe unbekannten Ursprungs.
+Wald/Dschungel: Ein zum größten Teil flaches Gebiet mit sich windenden Flüssen und kleinen Seen. Die Ackerkrume ist besonders reich an Nährstoffen, wodurch das Wachstum riesiger Bäume unterstützt wird, die weit in den Himmel ragen. Die Baumwurzeln reichen tief in das Erdreich. Dicht verwachsenes Wurzelwerk kann weder entfernt noch durchbohrt werden.
+
+=PAGE 35=
+Übertageanlagen sollten in Lichtungen zwischen den Bäumen errichtet werden, um die Wurzeln zu meiden. Es gehen jede Menge Geschichten über das seltsame Pflanzenleben in dieser Gegend um, bisher gibt es jedoch keinerlei Beweise.
+Wüste: Dieser trockenste Bereich des Planeten Zarg ist voller Sand und Wanderdünen. Die Auswirkung der Erosion ist hier offensichtlich. Riesige Felsformationen wurden unter dem Sand vergraben und zu einer undurchlässigen Masse verdichtet.
+Unter dem sand befinden sich enorme buntschillernde Kristallstrukturen. Zudem gibt es unterirdische Seen und Wasserquellen.
+
+=PAGE 36=
+Eis: In diesem gefrierschrankähnlichen Gebiet gibt es klirrend kalte Seen und zahlreiche Eisberge. Aufgrund der Überflutungsgefahr sollte man beim Graben auf diesen Ebenen besondere Vorsicht walten lassen. Dies gilt besonders für die Eisberge.
+Inseln: Dieses Gebiet besteht aus einer großen, im weiten Ozean verstreuten Inselgruppe. Alle Inseln sind unter der Wasseroberfläche verbunden und bilden somit eine ausgedehnte Unterwasser-Gebirgskette.
+Berge: Ein Gebiet mit zerklüfteten Gipfeln und unsicheren, felsigen Abhängen, indem sich nur wenige zum Graben geeignete Stellen finden lassen. Überall in dem Gebirge gibt es jedoch weitreichende Höhlen, die bessere Möglichkeiten für Bergarbeiten bieten.
+
+=PAGE 37=
+Unter der festen Oberfläche befinden sich zum Teil harte Felsablagerungen, die das Graben an manchen Stellen unmöglich machen. Zudem gibt es Wasserquellen.
+Felsiges Gebiet: Ein Gebiet ähnlich dem Grand Canyon mit zahlreichen Überhängen, Steilhängen und unsicheren Felsformationen. Unter der Oberfläche befinden sich riesige, undurchdringliche Felsflächen. Nahe der Oberfläche gibt es kaum Spuren von Wasser; tief im Erdinnern findet man jedoch zahlreiche, mit Wasser gefüllte Höhlen. Der Lauf seit langem versiegter Flüsse schuf eine Reihe zusammenhängender Höhlen und Durchgänge zwischen den Felsschichten. Gerüchten zufolge soll es auf dieser Ebene verlorene Städte geben, in denen die Geister der früheren Bewohner ihr Unwesen treiben.
+
+=PAGE 38=
+FLORA UND FAUNA
+
+Das Verschwinden der gesamten Frinklin-Expedition von 95 bedeutete einen schweren Schlag für die anthropologischen und botanischen Studien des Planten Zarg. Es bestehen aus diesem Grunde keinerlei schlüssige Berichte zur Flora und Fauna auf Zarg. Die folgenden Notizen wurden einer Reihe professioneller Aufzeichnungen und Zeugenberichten entnommen, es existieren jedoch sicherlich noch andere Tiere und Pflanzen. Senden Sie bitte Einzelheiten, Exemplare oder Skizzen neuer Lebensformen an Professor A. Mazonas, Kletterpflanzenturm, Grzimek-Institut für galaktisches Grünzeug.
+
+=PAGE 39=
+Triffidus Carnivorus...
+
+In Dschungel- und Waldgebieten
+beheimatet, wo sie sich mit den
+Gewächsen vermischt. Extrem
+bösartige fleischfressende Pflanze,
+die über einen großen Appetit verfügt.
+Kann anhand der ungewöhnlichen
+Blattfarbe identifiziert werden.
+
+Im Magen eines eingefangenen Exemplars wurden nach Infrarot-Untersuchungen ein Führer zum Entdecken gefährlicher Pflanzen für Anfänger sowie eine Brille ähnlich der von Dr. Frinklin gefunden.
+
+=PAGE 40=
+Fungus Kaleidoscopus...
+
+Diese Pilze wachsen an vielen
+Stellen in großen Mengen. Sie
+werden leicht an dem roten "Hut"
+mit weißen Punkte erkannt.
+
+Wissenschaftliche Studien haben gezeigt, daß der Verzehr dieser Pilze zahlreiche Auswirkungen haben kann. Einige Menschen starben ganz einfach, auf einige hatten die Pilze dieselbe Wirkung wie ein Stärketrank und andere wiederum schienen verwirrt und redeten unzusammenhängendes Zeug von rosafarbenen Giraffen.
+
+=PAGE 41=
+Stegosaurus...
+
+
+
+
+
+
+
+Großer Dinosaurier, der in unterirdischen Höhlen beheimatet ist. Sandfarbene Haut, zwei Hörner. Der im allgemeinen sanftmütige Stegosaurus greift sofort an, wenn er provoziert oder bedroht wird. In engen Passagen und Schächten kann der Stegosaurus seine Feinde vernichtend schlagen.
+
+=PAGE 42=
+Rotorysaurus...
+
+Ein eher seltamer Dinosaurier, der die unterirdischen Ebenen bewohnt, sich jedoch gelegentlich an die Oberfläche des Planeten verirrt. Der Rotorysaurus gilt als recht gelassen, reagiert jedoch auf Provokation und Angriff entsprechend und kann seinem Gegner schwere Verletzungen zufügwn.
+
+=PAGE 43=
+Velociraptor...
+
+Ein Dinosaurier von außergewöhnlicher Bösartigkeit. Braucht zum Angriff absolut keine Provokation schon der Anblick einer anderen Kreatur genügt. Obwohl er von kleinem Wuchs ist, ist seine kraft mit der des Stegosaurus vergleichbar. Um jeden Preis zu meiden. Wenn man auf einen Velociraptor trifft, sollte man entweder sofort das Weite suchen, oder aber ihn in die Minen der Gegner locken und dann weglaufen.
+
+=PAGE 44=
+Eius Horribilis...
+
+
+
+
+
+
+
+Herkunft unbekannt. Die einzige Beschreibung dieser Eier stammt von einem inzwischen pensionierten Schatzgräber. Hier ist seine Geschichte:
+
+"Es war einfach schrecklich. Wir sollten diesen Felsbrocken durchbrechen. Also, ich sag's Ihnen ehrlich, ...
+
+=PAGE 45=
+...das hat mit überhaupt nicht gefallen. Irgendwas war da faul. Also, wir haben uns durch den Felsen geschlagen, und dahinter war eine Höhle. Ich hab' hineingeleuchtet, aber es schien nichts drin zu sein. Ich hab zu meinem Kumpel gesagt: "Komm Bolbo, laß uns gehen. Zeit für einen Grok." Aber er ist nicht gekommen. Er hatte nämlich das dreckige Ei gesehen. "Laß das doch", habe ich gesagt, aber er hat nicht auf mich gehört. Er hat es aufgehoben und dann ist das Ding auf ihn gesprungen .... es war so furchtbar. Es ist irgendwie in ihn hineingegangen. Ich konnte nicht hinsehen. Ich hab' mich umgedreht und bin losgerannt. Es war ganz schrecklich, widerlich. Ham'se mal die Flasche?"
+
+=PAGE 46=
+
+
+
+
+
+
+
+
+Dickfellige Säugetiere...
+
+Große Säugetiere, die angeblich vor einer Million Jahren auf Zarg lebten. Die gefrorenen Überreste dieser Tiere wurden vor einem Jahr entdeckt, und wahrscheinlich gibt es in den vereisten Gebieten noch mehr.
+
+=PAGE 47=
+Das Fleisch der dickfelligen Säugetiere wurde won verhungernden Polarforschern verspeist:
+"Mnmn, nur eine ... Sekunde ... ich bin gleich mnmnmnm ... fertig mit ... kauen ..."
+"Ich glaube, ich werde zum Vegetarier.""Homm, homm, Herr Humbug, homm, homm."
+
+=PAGE 48=
+
+
+
+
+
+
+
+
+
+Fisch...
+
+Auf dem Planeten soll es eine große Vielfalt an Fischen geben. Die Erzählungen von Anglern haben sich jedoch als etwas unzuverlässig erwiesen.
+
+=PAGE 49=
+Nur wenige Exemplare wurden jemals zum Institut gebracht - "er ist mir entwischt" - und präzise Größenschätzungen scheinen unmöglich zu sein. Geschichten des wilden "Pikosaurus" sind ebenfalls mit Vorsicht (und etwas Zitronensaft) zu genießen.
+
+=PAGE 50=
+
+
+
+
+
+
+
+Sandwürmer...
+
+Große Landtiere obskuren Geschlechts. Diese scheuen Wesen leben wahrscheinlich tief unter der Erdoberfläche und werden nur selten gesehen, so daß man kaum etwas über ihre Verhaltungsmuster weiß. Es folgt der Bericht eines Stiegers zu seinem Zusammentreffen mit einem Sandwurm.
+
+=PAGE 51=
+"Wir haben ruhig vor uns hingegraben, d. h. so ruhig es geht, wenn man mit Dynamit arbeitet, als sich auf einmal der Boden unter meinen Füßen bewegte. Also, ehrlich gesagt hat mich das erst einmal etwas verwirrt. Ich hatte kaum Zeit nachzudenken, da fiel ich auch schon hin unt stieß mir den Kopf an. Gott sei Dank hat das aber geholfen, und mir wurde klar, daß das Viech vor mir so ein Wurm war ganz groß und überhaupt. Nicht daß ich Angst gehabt hätte - Ich nahm meine Schaufel, um mit ihm zu kämpfen. "Komm doch". hab' ich gesagt, aber er schängelte sich durch den Schacht und verschwandt. Ein richtiger Hasenfuß, wenn Sie meine Meinung hören wollen."
+
+=PAGE 52=
+Mysteriöse Erscheinungen...
+
+Über die Jahre hinweg gab es immer wieder Gerüchte über seltsame ätherische Wesen, die angeblich die Höhlen unterhalb der Zargoberfläche bewohnen sollen. Schatzgräber, die zurück an die Oberfläche flohen und ihre Geschichte erzählen konnten, sprachen von sich bewegenden, geisterartigen Erscheinungen, die die Gruppe angriffen und die Männer töteten. In anderen Geschichten heißt es, daß schatzgräberähniiche Wesen mit hohem Tempo von den Decken großer Höhlen heruntersturzten und die Männer innerhalb weniger Sekunden dahinmetzelten.
+
+=PAGE 53=
+In den Bars des Planeten wird erzählt, daß es sich dabei um die Geister der Schatzgräber handle, die von Claim-Räubern ihrem Schicksal - und sicheren Tod - überlassen und durch den Kontakt mit lebenden Schatzgräbern in Zombies verwandelt wurden. Offiziell werden solche Geschichten natürlich dementiert.
+
+In anderen Berichten hieß es, daß kleine. "außerirdisch-aussehende" Geschöpfe gesichtet worden wären, die irgendwie mit dem Eius Horribilis zusammenhingen. Die Berichte konnten nicht bestätigt werden, da diesbezügliche wissenschaftliche Expeditionen niemals zurückkehrten. Die Wesen könnten, so sie denn existieren, gefährlich sein!
+
+=PAGE 54=
+Über den ganzen Planeten verstreut gibt es mobile Portale, die gemeinhin Wirbeltore genannt werden. Diese ungewöhnlichen Objekte schweben sanft durch die unterirdische Welt. Wenn ein Schatzgräber versehentlich in ein solches Tor gerät, wird er unmittelbar an einen willkürlich bestimmten Ort innerhalb der Zone transportiert. Die religiösen Eiferer bei den Habich sind überzeugt, daß die Wirbeltore die geistigen Überreste jener Habich sind, denen die volle Erleuchtung versagt blieb, und die dazu verdammt sind, den Planeten Zarg in ihrem gegenwärtig unvollkommenen Zustand zu durchwandern. Weniger religiös angehauchte Schatzgräber halten sie für ein weiteres Wunder dieses wundersamen Planeten und suchen nach keiner Erklärung für ihre Existenz.... was auch sehr viel vernünftiger ist.
+
+=PAGE 55=
+Weite Teile des Planeten sind noch nicht karthographisch erfaßt und zum größten Teil auch noch nicht erforscht, weswegen die oben aufgeführten Einzelheiten auch nicht umfassend sind. Nehmen Sie sich also in acht, und seien Sie sich jederzeit bewußt, daß nicht alles so ist, wie es scheint.
+
+=PAGE 56=
+DER BERGBAULADEN
+
+Im Bergbauladen gibt es eine breite Palette an Ausrüstungsgegenständen, die alle von einem Schatzgräberveteranen ausgewählt wurden, der sich mit den gefährlichen Bedingungen unter Tage bestens auskennt. Der Großteil der Ausrüstung wurde zu Schleuderpreisen auf einem Flohmarkt eines kleinen Erdenterritoriums namens Großbritannien erstanden, wo der Bergbau nur noch eine entfernte Erinnerung ist.
+
+Wenn Sie den Laden betreten, zeigt Ihnen der liebenswürdige Ladenbesitzer gern, wie man seine Einkäufe tätigt. 
+
+=PAGE 57=
+Sein Bestandsbuch enthält die Preise und Beschreibungen aller vorrätigen Waren. Damit der Käufer die Waren betrachten kann, erscheint automatisch ein Hologramm der einzelnen Gegenstände.
+
+Um einen Gegenstand zu wählen, klicken Sie einfach auf das entsprechende Symbol. Der Preis wird automatisch von Ihrem Konto abgebucht.
+
+I. Die wirtschaftliche Situation kann Preisschwankungen (abhängig von der Verfügbarkeit der Waren) zu Folge haben.
+II. Die Geschäftsleitung behält sich das Recht vor, alles und jedes jederzeit und ohne Vorwarnung zu ändern.
+
+=PAGE 58=
+ARTIKEL FÜR DEN BERGBAU
+
+Schleusentore
+
+Preis: 80 Einheiten.
+Gewicht: 10 Hechel.
+
+Allgemeine Informationen: Schleusentoren können nur von demjenigen geöffnet und geschlossen werden, der sie installiert hat. Besonders nützlich in Gegenden, in denen die Gefahr von flutartigen Überschwemmungen besteht. Können zum Schutz von Grabungen vor rivalisierenden Schatzgräbern verwendet werden.
+
+=PAGE 59=
+Schleusentore sind extrem widerstandsfähig gegen Druck und halten den meisten Grabungsmaschinen stand. Sie können jedoch mit sehr viel Sprengstoff geöffnet werden.
+
+=PAGE 60=
+Telepol...
+
+
+
+Preis: 260 Einheiten.
+Gewicht: 12 Hechel.
+
+Allgemeine Informationen: Wahrscheinlich das wichtigste Gerät eines jeden Schatzgräbers. Mit dem Telepol kann man direkt von Telepol zu Telepol reisen. Zu Beginn der Grabungen erhält jeder Schatzgräberstamm einen Teleport. Habich können die Telepole der anderen Schatzgräberstämme benutzen. Anderen Schatzgräbern stehen nur die eigenen Telepole zur Verfügung.
+
+=PAGE 61=
+Schienen...
+
+
+
+Preis: 10 Einheiten.
+Gewicht: 3 Hechel.
+
+Allgemeine Informationen: Einzelne Schienenstränge sind recht kurz. Sie werden jedoch in Fünferpacks geliefert, wobei sich das angegebene Gewicht auf alle fünf bezieht. Die Schienen müssen korrekt verlegt werden. Wenn sie erst einmal liegen, bilden sie eine feste Verbindung mit dem Boden und können nicht mehr bewegt oder durchbohrt werden.
+
+=PAGE 62=
+Automatische Güterwagen...
+
+
+
+Preis: 100 Einheiten.
+Gewicht: 9 Hechel.
+
+Allgemeine Informationen: Ein genialer Güterwagen mit Selbstantrieb und Selbststeuerung. Kann große Mengen an Mineralien aufnehmen. Ideal für den schnellen Transport von Schatzgräbern oder Mineralien.
+
+=PAGE 63=
+Kleine Streckenvortriebsmaschine
+
+
+
+Preis: 150 Einheiten.
+Gewicht: 8 Hechel.
+
+Alloemeine Informationen: Kabellose Maschine. Spitzname: Maulwurf. Leicht und tragbar. Bohrt um vieles scheller als der schnellste schaufelschwingende Schatzgräber.
+
+=PAGE 64=
+Brückenbauteil...
+
+
+
+Preis: 25 Einheiten.
+Gewicht: 3 Hechel.
+
+Alloemeine Informationen: Unschätzbarer Gegenstand zum Überbrücken von Flüssen. Extrem stark. Kann schwere Lasten tragen. Das Brückenteil muß sicher im festen Boden verankert werden. Brücken sind leichte Ziele beim Überqueren ist besondere Vorsicht geboten.
+
+=PAGE 65=
+Aufblasbares Boot...
+
+
+
+Preis: 60 Einheiten.
+Gewicht: 5 Hechel.
+
+Alloemeine Informationen: Besonders widerstandsfähig. Tragekapazität: Ein Schatzgräber. Nicht geeignet bei hohem Seegang oder für längere Reisen.
+
+=PAGE 66=
+Vertikaler Bagger...
+
+
+
+Preis: 170 Einheiten.
+Gewicht: 10 Hechel.
+
+Alloemeine Informationen: Aufgrund des Bohrvorgangs oft als "Korkzieher" bezeichnet. Die Maschine kann nur verwendet werden, um vertikal nach unten zu graben. Wenn der "Korkzieher" in Betrieb gesetzt ist, gräbt er automatisch für eine zuvor festgelegte Zeit oder bis er auf ein Hindernis auftrifft. In feuchten Gebieten sollte mit dem Gerät vorsichtig umgegangen werden.
+
+=PAGE 67=
+Große Streckenvortriebsmaschine...
+
+
+
+Preis: 230 Einheiten.
+Gewicht: 11 Hechel.
+
+Alloemeine Informationen: Diese besser unter dem Namen "Monster" bekannte Maschine ist ein hervorragendes Grabegerät. Es kann sich ausgesprochen schnell durch Felsen graben. Bei der Handhabung des "Monsters" muß man extrem vorsichtig sein. Zeigen Sie auf den gewünschte Punkt und starten Sie die Maschine. Stellen Sie sich niemals vor das "Monster". Die Maschine kann nur vorwärts graben.
+
+=PAGE 68=
+Sprengstoff...
+
+
+
+Preis: 20 Einheiten.
+Gewicht: 4 Hechel.
+
+Alloemeine Informationen: VORSICHT: Hochexplosiv! Unerläßliche Ausrüstung zum Sprengen von Felsen oder zum Betreten der Minen des Gegners. Beim Sprengen sollte man möglichst keine Fehler machen, da diese tödlich enden können!
+
+=PAGE 69=
+Aufzug...
+
+Preis: 220 Einheiten.
+Gewicht: 12 Hechel.
+
+Alloemeine Informationen: Besonders nützlich zum Transportieren großer Mengen an Mineralien, Maschinen oder männern zwischen einem abgebauten Flöz und den Übertageanlagen. Wenn der Aufzug erst installert ist, kann er nicht mehr an einen anderen Ort verfrachtet ewrden. Der Aufzug muß korrekt installiert werden der obere Block und der untere Block MÜSSEN fest in der Erde verankert werden. Wenn diese Elemente sich nicht in der richtigen Position befinden, funktioniert der Aufzug nicht.
+
+=PAGE 70=
+TNT-Karte...
+
+
+
+Preis: 215 Einheiten.
+Gewicht: 3 Hechel.
+
+Alloemeine Informationen: Wahrscheinlich der für den Schatzgräber nützlichste Gegenstand (mit Ausnahme dieses Führers)! Unter Verwendung der besonderen Eigenschaften des TNT-Papiers zeigt die Karte die gesamte Zone mit allen Merkmalen. Wird ständig aktualisiert.
+
+=PAGE 71=
+Erste-Hilfe-Set
+
+
+
+Preis: 60 Einheiten.
+Gewicht: 5 Hechel.
+
+Alloemeine Informationen: Nach dem Kauf des Erste-Hilfe-Sets bauen dessen Heilkräfte das Durchhaltevermögen seines Besitzers langsam wieder auf. Das Set kann einem anderen Goldgräber gegeben werden, damit dieser von den verbleibenden "Medikamenten" profiteren Kann.
+
+=PAGE 72=
+DIE ZARGONISCHE BANK
+
+Der steile Erfolgskurs der zargonischen Bank wurde durch die jüngste Fusion mit der Bank von Schlimmland noch unterstützt, so daß sie ihre Operationen auf eine eigene Börse ausdehnen konnte. Die zargonische Bank kontrolliert jetzt alle finanziellen Transaktionen auf dem Planeten und hat einen Sparplan für alle Kunden entworfen. Das etwas ungewönliche an dem Plan ist, daß er obloatorisch ist.
+
+Wenn ein Schatzgräber ein Kassenkontor eröffnet, eröffnet die Bank ein Hortenkonto für den Kunden. Vom Hortenkonto kann nur dann Geld abgehoben werden, wenn der Schatzgräber den Planeten verlassen will.
+
+=PAGE 73=
+Ein Sprecher der Bank erklärte: "Es ist eine Versicherungspolice gegen Kunden, die den Planeten heimlich verlassen und ihre Schulden zurücklassen.
+
+Wenn die Grabungen aufgenommen werden, ist die Bank durchaus bereit, dem Hauptverantwortlichen einen Kredit von 100 Einheiten zu gewähren. Am Ende jeder erfolgreichen Grabung innerhalb einer Zone muß der Hauptschatzgräber jedoch den Kredit zurückzahlen.
+
+Wenn der Hauptschatzgräber die nächste Zone beginnt, gleicht die Bank ein etwaiges Defizit aus, damit ihm mindestens 100 Einheiten zur Verfüoung stehen.
+
+=PAGE 74=
+Wenn er natürlich schon 100 Einheiten besitzt, benötiot er keine Anleihe von der Bank.
+
+Die Bank verfolgt auch eine großzügige Politik, wobei Ausrüstung (Aufzüge, Maschinen usw.) in Zahlung gegeben werden können. Angenommen, ein Hauptschatzgräber schließt ein Minengebiet erfolgreich ab, dann will er sicher nicht die gesamte erworbene Ausrüstung zurücklassen. Die Bank veranlaßt, daß die Mine von Begutachtern besucht wird, die die Ausrüstung entfernen und dem Hauptschatzgräber ca. 75% des Wertes zahlen, sofern die Ausrüstung in passablem Zustand ist. Dadurch ist gewährleistet, daß seine Investitionen wenigsten einen gewissen Ertrag bringen.
+
+=PAGE 75=
+Der Betrag wird ohne weitere Abzüge in die nächste Zone übernommen. Die Bank macht natürlich einen extrem hohen Gewinn, wenn sie die Ausrüstung als new an andere Schatzgräber verkauft, aber das ist natürlich nur ein gemeines Gerücht, das von verstimmten, finanziell ruinierten Schatzgräbern in die Welt gesetzt wurde.
+
+=PAGE 76=
+DIE ZARGONISCHE BÖRSE
+
+Auf der zargonischen Börse herrscht wie auf jeder anderen Börse das Prinzip von Angebot und Nachfrage. Die Börse ist über ein Netzwerk mit anderen Börsen in der Galaxie verbunden, wodurch der Handel mit und die Preise von Mineralien oft durch die Geschäfte und Vorfälle auf anderen Planeten beeinflußt werden.
+
+Über dem Kopf des Kassierers befindet sich eine Anzeige, auf der die derzeit von diesem Kassierer gehandelten Mineralien oder Edelsteine aufgeführt sind.
+
+=PAGE 77=
+Wenn Sie die Anzeige wählen, sehen Sie den Wert des Minerals bzw. Edelsteins. Wenn Sie den Kassierer wählen, können Sie Ihre Mineralien oder Edelsteine verkaufen.
+
+Es werden immer nur die angezeigten Mineralien oder Edelsteine gekauft; die Handelsinteressen der Bank sind jedoch flexibel, so daß zu anderen Zeiten anderen Mineralien angekauft werden. Die Preise ändern sich auch ständig als Reaktion des Gesetzes von Angebot und Nachfrage. Ein großer Goldfund überflutet z. B. den Markt und mindert den Goldwert.
+
+=PAGE 78=
+Ein Edelstein behält allerdings immer seinen Wert: Jennit. Jennit ist ein rosafarbener Edelstein, der sehr selten vorkommt und daher ausgesprochen kostbar ist.
+
+Sämtliche Kassierer kaufen jederzeit mit Freuden Jennit an.
+
+=PAGE 79=
+DIE GESCHICHTE DER ZAGONNISCHEN MINEN
+
+Die Geschichte des Planten Zarg ist so schillernd wie die Edelsteine, die in seinen Bergwerken abgebaut werden. Seine legendären Reichtümer haben zu jeder Zeit zahlreiche Strandgutjäger, Schatzgräber, Kopfgeldjäger und andere, den schnellen Wohlstand suchende Händler angezogen.
+
+Leider gibt der Planet seine Schätze jedoch nicht so leicht ab, und nur wenige verließen inn reicher, als sie ihn betraten. Ja, viele haben ihn nie mehr verlassen. Der Grund für Zargs Reichtum ist auch der Grund für die Probleme beim Abbau der Schätze. Sie entstanden durch die heftigen vulkanischen und tektonischen Aktivitäten, ...
+
+=PAGE 80=
+...die den Planeten acht Monate im Jahr beuteln. Während dadurch die Mineralienvorkommen unter der Oberfläche regeneriert werden, zerstören die Erschütterungen die meisten Strukturen über Tage. Die Überreste vieler untergegangener Städte und Zivilisationen sollen sich angeblich noch tief in der Erde befinden, verschwunden in Abgründen und Schlünden.
+
+=PAGE 81=
+Banküberfall bei Tageslicht
+
+Es gab schon viele Versuche, die
+zargonische Bank auszurauben. Der
+erfolgreichste Banküberfall wurde
+von dem legendären Juwelendieb
+Dieter Ieb durchgeführt.
+
+Gut getarnt und im Vertrauen auf seine Intelligenz erschien D. Ieb als Inspektor, der vom Präsidenten der Interplanetarischen Banken GmbH geschickt wurde, um die Sicherheitssysteme zu überprüfen. Er war so überzeugend, daß ihn die Bankangestellten durch die Bank führten, ihm die Alarmanlagen zeigten und die Codenummern gaben.
+
+=PAGE 82=
+In der Nacht kam der Bankräuber zurück, um die erlangten Informationen in der Praxis zu prüfen. Als die Bank am Morgen von den Angestellten geöffnet wurde, waren die Tresore leer. Nur ein kleiner Zettel war zu finden, auf dem stand:
+
+Das war ich nicht. Es waren Tag S. Licht und Ü. B. Rfall! Ha, ha, ha, ha. Danke für die Steinchen!
+
+D. Ieb
+
+=PAGE 83=
+Der Zusammenbruch von 94
+
+An diesem Tag, der als Schwarzer Dienstag (nicht zu verwechseln mit dem Düsteren Dienstag, an dem alle Transaktionssysteme zusammenbrachen ein F'Targ wurde später gefeuert, weil er Mikrochips aus den Computern genommen hatte. Seine Entschuldigung "sie sind für meine Sammlung" galt als nicht akzeptabel) in die Geschichte einging, wurde die Bank in ihren Grundfesten erschüttert, als ein aus der Kontrolle geratenes "Monster" (eine große Streckenvortriebsmaschine) die Kellerwände der Bank durchbrach.
+
+=PAGE 84=
+Millionen von Einheiten gingen verloren. Die Diebe wurde niemals gefunden. Interessant war jedoch, daß im gesamten darauffolgenden Monat kein Grablinger zu irgendeinem Zeitpunkt aufrecht gesehen wurde.
+
+=PAGE 85=
+Spieltips und -ratschläge für den Gang durch die alten Minen.
+
+Viele Goldgräber sind von ihren Expeditionen zurückgekehrt und haben von Graffitis in den alten Minen berichtet, die in der Absicht nachfolgenden Goldgräbern Tips und Ratschläge zu geben auf die Höhlenwände gesprayt worden sind.
+
+Die wichtigsten Tips sind:
+
+Wenn Du so schnell wie möglich zu Reichtümern kommen willst, grabe nicht zu tief.
+
+=PAGE 86=
+Setze Brücken klug ein, denn sie erlauben Dir nicht nur Wasser zu überqueren, sondern auch höher und weiter zu springen.
+
+Verausgabe Dich nicht beim Versuch, Dich durch unbezwingbaren Fels zu graben, sondern sprenge den verflixten Brocken einfach in die Luft. Aber aufgepaßt, überflute dabei nicht den ganzen Tunnel, denn Du kannst Dir keinen Fluchtweg aus der Zone freisprengen.
+
+Du kannst zwar Deine Feinde durch blutrünstiges Töten vermindern, aber vergiß nicht, daß die Bank von Zarga mit Zongs und nicht mit Leichen handelt. Also suche Edelsteine und nicht Rache.
+
+=PAGE 87=
+Abgesehen von diesen guten Tips solltest Du folgendes nie vergessen:
+
+- Speichere das Spiel nach Beendung jeder Zone.
+
+- Bringe Deine Juwelen immer sofort zur Bank, um Deinen Reichtum gegenüber Deinem Gegner zu maximieren, und um Diebstähle in der Mine zu vermeiden.
+
+- Vergiß nie, wie wertvoll Deine Ausrüstung ist. Du kannst nämlich mit ihr handeln und so zu einer neuen Zone gelangen.

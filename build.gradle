@@ -1,0 +1,56 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.4.2'
+    }
+}
+
+allprojects {
+    apply plugin: 'eclipse'
+
+    version = '1.0'
+    ext {
+        appName = 'Diggers'
+    }
+
+    repositories {
+        google()
+        mavenLocal()
+        mavenCentral()
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+        maven { url 'https://oss.sonatype.org/content/repositories/releases/' }
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+project(':desktop') {
+    apply plugin: 'java-library'
+
+    dependencies {
+        implementation project(':core')
+        api "com.badlogicgames.gdx:gdx-backend-lwjgl3:$gdxVersion"
+        api "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-desktop"
+    }
+}
+
+project(':core') {
+    apply plugin: 'java-library'
+
+    // Android's d8 dexer requires Java 8 bytecode in the core module so it
+    // can be consumed from the Android build. Desktop keeps using newer
+    // bytecode by default (java-library on JDK 17).
+    sourceCompatibility = '1.8'
+    targetCompatibility = '1.8'
+
+    dependencies {
+        api "com.badlogicgames.gdx:gdx:$gdxVersion"
+        testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+    }
+
+    test {
+        useJUnitPlatform()
+    }
+}

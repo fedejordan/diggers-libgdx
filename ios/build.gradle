@@ -1,0 +1,182 @@
+// iOS module — built with MobiVM (the maintained RoboVM fork). All builds
+// require macOS + Xcode; the plugin shells out to xcode-select tools to
+// compile the LLVM bitcode and assemble the .ipa.
+//
+// Typical invocations (run from the repo root):
+//   ./gradlew :ios:launchIPhoneSimulator   # debug build into the simulator
+//   ./gradlew :ios:launchIOSDevice         # debug build into a tethered device
+//   ./gradlew :ios:createIPA               # release .ipa for TestFlight
+//
+// First-time setup: install the MobiVM Xcode templates once with
+//   ./gradlew :ios:robovmInstall
+
+buildscript {
+    repositories {
+        mavenCentral()
+        maven { url 'https://oss.sonatype.org/content/repositories/snapshots/' }
+    }
+    dependencies {
+        classpath "com.mobidevelop.robovm:robovm-gradle-plugin:$roboVMVersion"
+    }
+}
+
+apply plugin: 'java-library'
+apply plugin: 'robovm'
+
+sourceCompatibility = '1.8'
+targetCompatibility = '1.8'
+
+sourceSets {
+    main {
+        java.srcDirs   = ['src/main/java']
+        // The MobiVM resource pipeline ignores Java resources directly; the
+        // game's tex/sfx/mus/lvl/book assets are bundled via robovm.xml's
+        // <resources> block, which points at desktop/src/main/resources.
+        resources.srcDirs = []
+    }
+}
+
+dependencies {
+    implementation project(':core')
+    implementation "com.badlogicgames.gdx:gdx-backend-robovm:$gdxVersion"
+    implementation "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-ios"
+    implementation "com.mobidevelop.robovm:robovm-rt:$roboVMVersion"
+    implementation "com.mobidevelop.robovm:robovm-cocoatouch:$roboVMVersion"
+}
+
+ext {
+    mainClassName = 'com.mhatxotic.diggers.ios.IOSLauncher'
+}
+
+// MobiVM tasks expect compiled .class files — wire them after :build so
+// `launchIPhoneSimulator` etc. compile fresh code before packing the bundle.
+launchIPhoneSimulator.dependsOn build
+launchIPadSimulator.dependsOn build
+launchIOSDevice.dependsOn build
+createIPA.dependsOn build
+
+// Xcode 16 stores provisioning profiles in a new location and a background
+// service (`com.apple.dt.Xcode`) actively prunes files dropped into the
+// legacy `~/Library/MobileDevice/Provisioning Profiles/` dir during the
+// build. MobiVM 2.3.21 only scans the legacy dir, so without this sync the
+// device build fails with "No provisioning profile ... matches bundle ID"
+// — or, worse, succeeds partially and then fails 1+ min in when MobiVM
+// goes to copy the .mobileprovision into the bundle and discovers Apple
+// already deleted it. We:
+//   1. Copy every Xcode-managed profile into the legacy dir.
+//   2. Set the `uchg` (user-immutable) flag so the cleanup daemon can't
+//      remove the file during the AOT compile. Re-running this task first
+//      clears the flag so the copy can overwrite the previous file.
+//
+// To remove the locked profiles manually later:
+//   chflags nouchg ~/Library/MobileDevice/Provisioning\ Profiles/*.mobileprovision
+//   rm           ~/Library/MobileDevice/Provisioning\ Profiles/*.mobileprovision
+task syncXcodeProvisioningProfiles {
+    description = 'Copy Xcode 16+ provisioning profiles into the legacy MobiVM location and lock them against the cleanup daemon'
+    doLast {
+        def home = System.getProperty('user.home')
+        def src  = file("${home}/Library/Developer/Xcode/UserData/Provisioning Profiles")
+        def dst  = file("${home}/Library/MobileDevice/Provisioning Profiles")
+        if (!src.exists()) {
+            logger.lifecycle("[provisioning] new Xcode dir not found, skipping sync")
+            return
+        }
+        dst.mkdirs()
+        int count = 0
+        src.eachFileMatch(~/.*\.mobileprovision/) { f ->
+            def target = new File(dst, f.name)
+            // Drop uchg from the previous copy (if any) so we can overwrite.
+            if (target.exists()) {
+                exec {
+                    commandLine 'chflags', 'nouchg', target.absolutePath
+                    ignoreExitValue = true
+                }
+            }
+            target.bytes = f.bytes
+            // Lock against the macOS cleanup daemon.
+            exec {
+                commandLine 'chflags', 'uchg', target.absolutePath
+                ignoreExitValue = true
+            }
+            count++
+        }
+        logger.lifecycle("[provisioning] synced + locked ${count} profile(s) from Xcode dir → MobiVM dir")
+    }
+}
+launchIOSDevice.dependsOn        syncXcodeProvisioningProfiles
+launchIPadSimulator.dependsOn    syncXcodeProvisioningProfiles
+launchIPhoneSimulator.dependsOn  syncXcodeProvisioningProfiles
+createIPA.dependsOn              syncXcodeProvisioningProfiles
+
+// MobiVM 2.3.21 ships an old `libimobiledevice` that pre-dates iOS 17 and
+// can't talk to current devices over USB ("No devices connected"), even when
+// `xctrace`/`devicectl` see them perfectly. The build itself (AOT + sign)
+// works fine — only the launcher fails. This task takes the freshly-signed
+// `.app` and installs+launches it on the first connected device via Apple's
+// modern CoreDevice tooling (`xcrun devicectl`), bypassing libimobiledevice.
+//
+// Usage:
+//   ./gradlew :ios:installAndRunOnDevice
+//
+// If you have multiple devices connected, pass the UDID:
+//   ./gradlew :ios:installAndRunOnDevice -PiosDeviceUdid=<UDID>
+// Force MobiVM's launchIOSDevice to run before installAndRunOnDevice so any
+// Java/asset change gets re-AOT-compiled and re-signed. launchIOSDevice
+// reports BUILD SUCCESSFUL even when its libimobiledevice launch step fails
+// (the exception is swallowed), so we can chain off it without --continue.
+task installAndRunOnDevice {
+    description = 'Recompile + re-sign + install + launch on a connected iPhone via devicectl (works on iOS 17+)'
+    dependsOn launchIOSDevice
+    doLast {
+        def app = file("${buildDir}/robovm.tmp/Diggers.app")
+        if (!app.exists()) {
+            throw new RuntimeException(
+                "No .app at ${app}. Run :ios:launchIOSDevice first to build + sign — " +
+                "it will fail at the launch step but produces the bundle.")
+        }
+        // Read app.id from robovm.properties so this task stays in sync with
+        // whatever bundle ID the signing config used.
+        def props = new Properties()
+        file('robovm.properties').withInputStream { props.load(it) }
+        def appId = props.getProperty('app.id')
+
+        // Resolve target device — explicit -PiosDeviceUdid wins, otherwise
+        // pick the first non-simulator device devicectl reports.
+        def udid = project.findProperty('iosDeviceUdid')
+        if (!udid) {
+            def listOut = new ByteArrayOutputStream()
+            exec {
+                commandLine 'xcrun', 'devicectl', 'list', 'devices'
+                standardOutput = listOut
+            }
+            // devicectl rows look like: "iPhone FJ  iPhone-FJ...  <UDID>  <state>  iPhone 15..."
+            // State varies: "connected" / "available (paired)" / "unavailable".
+            // We accept any non-Simulator row that has a UDID — devicectl
+            // itself will reject the install if the device is actually unreachable.
+            def line = listOut.toString().readLines().find {
+                it =~ /[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}/ \
+                    && !(it =~ /Simulator/) \
+                    && !(it =~ /^---/) \
+                    && !(it =~ /^Identifier/)
+            }
+            if (!line) {
+                throw new RuntimeException(
+                    "No connected iOS device found via `xcrun devicectl list devices`. " +
+                    "Plug the iPhone in and confirm it appears.")
+            }
+            udid = line.trim().split(/\s+/).find { it =~ /^[0-9A-F-]{36}$/ }
+            if (!udid) throw new RuntimeException("Couldn't parse UDID from: ${line}")
+        }
+        logger.lifecycle("[installAndRun] device=${udid} appId=${appId} app=${app}")
+
+        exec {
+            commandLine 'xcrun', 'devicectl', 'device', 'install', 'app',
+                        '--device', udid, app.absolutePath
+        }
+        exec {
+            commandLine 'xcrun', 'devicectl', 'device', 'process', 'launch',
+                        '--device', udid, appId
+        }
+        logger.lifecycle("[installAndRun] Launched ${appId} on ${udid}")
+    }
+}

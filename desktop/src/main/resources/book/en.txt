@@ -1,0 +1,682 @@
+=PAGE 1=
+THE BOOK OF ZARG
+
+This book contains information about most aspects of the planet Zarg and provides vital details for anyone wishing to set up mining operations upon it. This information is listed under chapter headings. To obtain the information you require, simply click on the appropriate chapter heading and the chosen page will appear. In the left hand margin of the book is a row of buttons that enable you to turn to any page you require.
+
+=PAGE 2=
+CHAPTER HEADINGS
+
+ABOUT THIS BOOK
+HOW TO START DIGGERS (OPTIONS FOR THE GAME)
+THE PLANET ZARG and THE GLORIOUS 412th
+DIGGERS RACE DESCRIPTIONS
+ZONE DESCRIPTIONS
+FLORA AND FAUNA
+THE MINING STORE
+MINING APPARATUS
+ZARGON BANK
+ZARGON STOCK MARKET
+ZARGON MINING HISTORY
+
+=PAGE 3=
+ABOUT THIS BOOK
+
+The Book of Zarg is simplicity itself to use. The Book uses a revolutionary substance called TNT to display its pages. (See TNT.) Consequently, the Book only needs to contain the cover, one sheet of TNT and the control mechanism for TNT: three cut emeralds that are embedded into the spine of the Book.
+
+The top emerald returns the reader to the index page.
+The 2nd emerald moves the reader to the next page.
+The third emerald takes the reader back to the previous page.
+
+=PAGE 4=
+Simply pressing the relevant buttons will allow the reader to skip to the page of their choice.
+
+Chapter selection is made by choosing which chapter they would like to read and simply pointing at the heading. This will take the reader to the first page of that chapter.
+
+TNT
+
+The Book of Zarg is made of a remarkable paper-like substance known as TNT (Texturised Neural Transistors). The process of creating this paper is so mind-bogglingly complicated that it is only fully...
+
+=PAGE 5=
+...understood by the three-brained Sloargs that inhabit the Great Hall of a Thousand Rustling Intellects on the planet Cerebralis, therefore an explanation will not be attempted. Suffice it to say that however it is done, TNT has had an impressive, some may say revolutionary (but then you always get some people - normally with suspicious facial hair and a poorly recorded demo tape in their pockets - who say that sort of thing) effect on all kinds of books.
+
+TNT's effects are threefold and simple to explain.
+
+A. One sheet of TNT can contain an infinite number of words, thereby reducing the thickness of books to one page.
+
+=PAGE 6=
+B. When a reader touches a sheet of TNT, it scans their brain to ascertain speech and reading patterns. A fraction of a nanosecond later it then presents the text in the reader's preferred language.
+
+C. If an illustrator uses a special ink to draw on a page of TNT, when that page is opened, the illustration moves.
+
+Eye-catching indeed, and the results of a random survey of readers' reactions to TNT are equally illuminating.
+
+=PAGE 7=
+"New fangled nonsense. Blasted pictures won't stop moving. It'll never catch on, give me my quill and ink any day."
+
+"That's radical. It's like, you know, it's revolutionary. I'm in a band by the way, do you want to hear my tape?"
+
+=PAGE 8=
+HOW TO START DIGGERS
+
+THE CONTROLLER'S OFFICE
+
+Every time you start a new game, complete a level, or terminate an existing game, you will be returned to the Controller's Office. The Controller will prompt you to select a level to either begin your mining operations or continue those successful operations.
+
+Before you begin, we recommend you read the sections on the different types of environmental zones you may encounter later in the Book. It will help in planning your movement across the planet.
+
+=PAGE 9=
+When you first start the game, you will only be able to select one of two zones for your initial operation, either "DHOBBS" or "AZERG." These are situated in the top left hand corner of the map. If you successfully complete one of these levels you may continue expanding your mining operation into any adjacent zones, and so work your way around the planet.
+
+When you successfully complete a zone, either economically or through wiping out your opponent, a flag of success will be raised on that zone.
+
+=PAGE 10=
+After selecting the zone of your choice, you are returned back to the Controller's Office. If you are starting a new game, he will suggest you now choose a race of diggers in which to invest your money. Each race has different characteristics, different goals, different strengths and weaknesses. (See chapter on RACES later in the Book. We recommend you study the race descriptions before you make your choice, as you must use the same race throughout the game.
+
+In the Race Selection area, you can view a summary of the characteristics of each race, the sketched page and information can be turned by clicking in the right hand corner of the page. Selection is made by clicking
+
+=PAGE 11=
+anywhere else on the page.
+
+Once you have proceeded through these selection criteria you can begin the game.
+
+THE BANK
+
+The left hand door in the corridor of the Zargon Trading Centre.
+For a more detailed description of the Banking operations and the Zargon Stock Exchange, see the relevant chapters further in this book. But here is a brief description of how to use the system.
+
+=PAGE 12=
+If during your mining operations you mine some precious jewels or minerals you can sell them at the Bank. By selecting the home icon (see overleaf) you are transported back to the Zargon Trading Centre.
+
+When you first enter the Bank, the display screens above each of the tellers' windows will show a representation of which minerals and jewels they are trading in. If you have any jewels of the type displayed, you may ask the teller what price he is currently paying for those minerals. If you feel that it is a good price, you can sell the jewels, and the value will be added to your Current Cash Account. If you do not feel it is a good price, or they are not trading
+
+=PAGE 13=
+the minerals you are carrying, then you can leave the Bank and return at a later date to see if they are offering a better price or are trading in those jewels.
+
+=PAGE 14=
+CONTROL ICONS
+
+
+Character Movement
+
+Digging
+
+Home                                             (only available at base camp)
+
+Wait
+
+Search
+
+Teleport
+
+=PAGE 15=
+Jump
+
+Walk Right
+
+Wait
+
+Run left
+
+Stop
+
+Run Right
+
+Return to main menu
+
+Walk left
+
+=PAGE 16=
+
+Digging directions
+
+
+Pick up
+
+
+Put down and inventory
+
+
+Search
+
+
+Cycles between teleports
+
+=PAGE 17=
+                                     CONTROL PANEL
+Cash Account                Items and gems collected
+
+
+
+¶                    Stamina             Who is winning
+¶                                (Green flag is computer player 
+¶                                         Pink flag is you)
+State of individual diggers
+¶     Panic OK Busy Bored Dead
+¶                                    ¶      Diggers status   Electronic Book
+
+
+
+Digger selected      Machine selection      Diggers location
+
+=PAGE 18=
+DESCRIPTION OF RACE CHARACTERISTICS
+
+Stamina                                         Aggressiveness
+
+Strength                                        Specials
+
+Patience                                        Teleport power
+¶                                                      (Habbish only)
+Digging speed
+
+Intelligence                                    Double healing
+¶                                                      (F'Targs only)
+
+=PAGE 19=
+LOADING & SAVING
+
+Between zones you are able to save your game or load an existing game. This is done when you are standing at the controller's desk. Selecting the filing tray will give you the option to save the game at that point or load an existing game.
+
+=PAGE 20=
+THE PLANET ZARG
+
+Stories of the Planet Zarg's mineral wealth are legendary. Large amounts of minerals and ores, including diamonds, rubies, emeralds and gold can be found below the planet's surface; the enormous volcanic activity that created these riches also threw up a large number of perils and hazards. As a result, mining the Planet Zarg is an extremely hazardous operation. Early diggers lured by labels on space charts saying 'here be treasures' perished in their thousands.
+
+Another hazard facing workers was the fighting between rival races of diggers and the general lawlessness on
+
+=PAGE 21=
+the planet. In addition, too much uncontrolled digging was damaging the planet's subterranean stability and huge chasms were beginning to appear without warning.
+
+The planet's authorities decided to act to contain these problems. The first result of their deliberations was to allow only one month's digging per year, beginning on the glorious 412th. For the remaining 17 months a year, mining operations are forbidden.
+
+As well as the rule of the glorious 412th, the authorities have also cleaned up and formalised digging procedures on the planet. The following rules now also apply:
+
+=PAGE 22=
+1. Only five races of diggers are permitted to dig on the planet.
+
+2. Each dig must be registered at the Zargon Mineral Trading Centre.
+
+3. All minerals mined must be exchanged for cash at the Zargon Bank.
+
+4. To encourage healthy competition, two races of diggers are allowed to mine each area of the planet.
+
+=PAGE 23=
+RACE DESCRIPTIONS
+
+The Habbish
+An enigmatic secretive breed who
+are rumoured to be extremely
+clever and have developed special
+telepole transportation powers.
+These cowled creatures are the
+weakest of the races and although
+they could continue digging for a
+long time, they are very impatient and soon lose interest in digging, preferring wherever possible to pilfer valuables mined by others.
+
+=PAGE 24=
+The Habbish are a mystical order ruled by their Lord High Habborg. This exalted being has decreed that his followers must build a fabulous temple complex, encrusted with gold and jewels in his name. The Habbish have begun this work, but money is running out. They need to mine as many valuables as possible in order to complete the temple and pay off the galactic repo-men, the baseball bat wielding Thungurs.
+
+The Habbish are ruled by a most peculiar calendar and at various unpredictable and often inconvenient times, they will drop everything to gather into a circle and chant to the Lord High Habborg. They become easily upset if their digging plans are unsuccessful and bow to their master for forgiveness if they do not regularly mine valuables.
+
+=PAGE 25=
+The Grablins
+Ideally suited to mining. They are
+very fast diggers and can keep
+digging for long periods of time
+without stopping. Their small size
+makes them very mobile about the
+mines as they can squeeze into
+narrow fissures and work in low
+tunnels. Although strong, they are not very good fighters and can be easily defeated by the Quarriors.
+
+The Grablins' only weakness is for the fiendishly strong drink, Grok. Although described by others as an "unaquirable taste" with a smell "worse than the...
+
+=PAGE 26=
+...breath of a fire-breathing Scabrosaur from the swirling slime pools of Sulphuria" and "more useful as a defensive shield against thermonuclear war than as a drink", the Grablins cannot get enough of the stuff.
+
+Unfortunately, because the ingredients that make up Grok (ingredients too unfeasibly disgusting to be mentioned here) are extremely expensive, the Grablins constantly need money.
+
+Their ultimate aim is to amass enough riches to build their own brewery. However, due to the unpleasant side effects of brewing the drink, they first have to buy their own deserted planet on which to site their brewery.
+
+=PAGE 27=
+The Quarriors
+This warlike race are a bunch of
+real rough diamonds. As their name
+suggests, the Quarriors began
+searching for riches in quarries
+before graduating downwards to
+open cast mining and then into digging.
+
+The strongest of all the races, the Quarriors are also expert saboteurs and dynamite with dynamite. However, the Quarriors have not yet adapted well to cramped mining conditions; they tire easily and are slow at digging. They are extremely reliable and patient, but lack initiative.
+
+=PAGE 28=
+The Quarriors are flat broke as they were recently tricked by a second-hand arms salescreature. Their ambition is to build a fortified encampment where they can practice weapons and digging skills safe from their enemies.
+
+=PAGE 29=
+The F'Targs
+This resilient race of diggers
+are extremely curious and great
+collectors of scrap metal. They have
+an insatiable desire to build things
+from the scraps they are always
+picking up. As a result, their
+buildings and machines all have a
+shambolic patched-up appearance.
+
+The F'Targs are the second fastest diggers. They are slower than the Grablins but can continue mining much longer than the others. They enjoy digging but can be distracted by objects that take their fancy.
+
+=PAGE 30=
+Their desire to collect often gets them into trouble outside the mines. They are not very aggressive or good at fighting but if hurt, they can heal themselves twice as quickly as any other diggers.
+
+The F'Targs' ambition is to collect enough money to build their proposed Museum of Metal Marvels (unkindly nicknamed the Scrapheap) in which they wish to house historic scrap and sculptures of an unusual or enlightening nature.
+
+=PAGE 31=
+ZONE DESCRIPTIONS
+
+Grassland - a flat savannah area with rivers breaking up the swathes of grass. Below ground are more rivers, caverns and a small amount of impenetrable rocks. Recent finds include fossilised remains of large creatures of unknown origin.
+
+Forest/Jungle - mainly flat area broken up by undulating rivers and small lakes. The top soil in this area is extremely rich in nutrients and supports the growth of giant trees that reach high up into the sky. The roots of these trees grow to an enormous length and depth in the earth. Where roots have grown
+
+=PAGE 32=
+around each other, they form thick entanglements that are too strong to be dug through or removed. Pit heads should be set up in clearings between trees to avoid these roots. Wild stories of strange plant life in this area abound, but no proof has yet been found to confirm them.
+
+Desert - shifting sands and dunes cover this arid area of Zarg. The effects of erosion are evident here. Huge rock formations have been  buried by the sand and compressed into impervious strength.
+
+=PAGE 33=
+Huge, brightly-coloured crystal structures stretch under the sand. Underground lakes and water sources exist below the surface.
+
+Ice - this is an area of freezing conditions with ice-cold seas and many ice-bergs. Particular care should be taken when digging within these levels because of the danger of flooding, especially in Icebergs.
+
+Islands - this area is made up of a vast archipelago of islands dotted around a large ocean. All islands are joined deep below the water's surface to form a huge sub-aqua mountain range.
+
+=PAGE 34=
+Mountains - area of jagged peaks and unstable rocky slopes which offers few places suitable for digging. However, scattered through the mountains are large caves which may provide better opportunities for operations.
+
+Below the tough surface are deposits of hard rock which make digging impossible in some areas. Water sources can also be found below ground.
+
+Rocky Ground - an area resembling the Grand Canyon, it has numerous overhangs, precipices and precarious rock formations. Below the surface are large areas of impenetrable rock. Very little water is evident near the surface but deep in the earth, water filled caverns abound.
+
+=PAGE 35=
+The course of long dried up rivers has created series of interlocked caves and passages between rock layers. Lost cities are believed to be in this level, possibly haunted by their former occupants.
+
+=PAGE 36=
+FLORA AND FAUNA
+
+The disappearance of the entire Frinklin Expedition of '95 dealt a severe blow to anthropological and botanical studies on the Planet Zarg. As a result, no conclusive report on Zarg's flora and fauna exists - the following notes and pictures have been taken from a variety of professional and eye witness reports - and it is certain that other plant and animal life exists on the planet. Please send details, samples or sketches of new life forms to Professor A. Mazon, Tower of Creepers, Attenborough Institute of Galactic Greenery.
+
+=PAGE 37=
+Triffidus Carnivorous...
+
+Lives in jungle and forest areas
+where it blends in with other
+trees and foliage. Extremely
+ferocious carnivorous plant,
+possessing a large appetite. Can be
+identified by its unusual leaf colour.
+Upon capture and infra-red studying, one specimen's stomach was found to contain a beginner's guide to spotting dangerous plants and a pair of spectacles of a similar prescription to Dr Frinklin's.
+
+=PAGE 38=
+Fungus Kaleidoscopus...
+
+Found on the surface in a
+variety of locations, these fungi grow
+in large clusters. Easily
+recognised by large red 'hat'
+with white spots. During a
+scientific study, results showed that eating the mushrooms can have a wide variety of effects upon some simply died, some became twice as strong while others seemed distracted and talked gibberish about pink giraffes.
+
+=PAGE 39=
+
+
+
+
+
+
+
+
+Stegosaurus...
+
+Large dinosaur that lives in subterranean caves. Sandy coloured skin, two horns.
+Normally docile, Stegosaurus will charge if provoked or threatened. In narrow tunnels Stegosaurus is capable of
+
+=PAGE 40=
+crushing victories over enemies.
+
+Rotorysaurus...
+
+A rather strange dinosaur, who inhabits the subterranean levels but occasionally strays to the surface of the planet. Generally considered to be rather placid; however, if provoked or attacked can turn and inflict severe damage on its aggressors.
+
+Velociraptor...
+
+A dinosaur of quite astounding viciousness. Needs absolutely no provocation to attack. Simply hates the...
+
+=PAGE 41=
+...sight of almost all other creatures, and although small in stature can deliver a blow with the strength of a Stegosaurus. Avoid at all costs. If encountered, run away very quickly, or lure into your opponent's mines, then run away.
+
+=PAGE 42=
+
+
+
+
+
+
+
+
+Eggus Horribilis
+
+Provenance unknown. The only description of these eggs is supplied by a miner, now retired. His story is below.
+
+"It was 'orrible. The guvnor said we should dig into
+
+=PAGE 43=
+this bit of rock. Well, I don't mind telling you, I didn't like it, not one bit. Something was wrong you know, it wasn't quite right ... Anyway, not that I'm one to go on, we dug through this rock and found ourselves in a cave. I flashed the light around but it seemed empty. "Let's go Bolbo," I said. "Time for Grok break." Well he didn't come, he'd seen this dirty great egg. "Leave it alone," I said, but he didn't listen. He picked it up and this thing leapt out at him. ooh it was 'orrible, it sort of absorbed itself into him. I couldn't watch, I turned and ran. It was a terrible thing, where's that bottle ...?"
+
+=PAGE 44=
+
+
+
+
+
+
+
+
+Woolly Mammals
+
+Large mammals who are thought to have lived on Zarg a million years ago. The frozen remains of one of these beasts was discovered one year ago and more may be discovered in a petrified condition in icy areas. Woolly
+
+=PAGE 45=
+mammal meat has been eaten by starving Arctic explorers:
+"Mnmn, just give me a ... second to stop mnmnmn ... chewing ..."
+"I think vegetarianism is about to get a new convert."
+"Hommm, hommm, Lord Habborg, hommm, hommm."
+
+=PAGE 46=
+
+
+
+
+
+
+
+
+
+Fish
+
+Many varieties of fish are believed to exist. However anglers' stories have proved somewhat unreliable. Few examples have ever been brought to the institute, "it
+
+=PAGE 47=
+got away" - and accurate size estimates have proved impossible. Tales of the ferocious "Pikosaurus" must also be taken with a pinch of salt (and maybe freshly squeezed lemon).
+
+=PAGE 48=
+
+
+
+
+
+
+
+Sand Worms
+
+Large land-locked beasts of obscure gender. These shy creatures are believed to live deep underground, they are rarely seen and little is known of their behavioural patterns. The following is a Quarrior's account of his encounter with a sand worm.
+
+=PAGE 49=
+"We were minding our own business, tunnelling away quietly - well, as quiet as you can get with dynamite and suddenly the floor starts moving below me. I don't mind telling you that it confused me for a minute, I hardly had time to think before I fell back and cracked my head. Luckily that seemed to help and I realised it was one of them wormy things - big an' all, it was. Mind you I wasn't frightened, I grabbed a shovel and was about to take it on. "Come on." I said to it, but it just sort of wormed its way down the tunnel and disappeared - I wonder if that's how it got its name, you know wormed? ... Anyway, I reckon they're chicken..."
+
+=PAGE 50=
+Mysterious sightings!
+
+Over the years, rumours have surfaced about strange ethereal beings inhabiting the caverns deep under the planet Zarg. Miners who have escaped back to the surface and who could retell their stories speak of slow moving ghostly apparitions attacking the group, killing the men, further stories talk of digger like creatures with great speed swooping down out of the roofs of large caverns and killing swiftly. Mining stories that are retold in the many bars on the planet, say that the Ghosts are from those miners who were left to die by claim jumpers, and the Zombies are the result of those ghosts' contact with living diggers.
+
+=PAGE 51=
+Our advice is to avoid these supposed apparitions at all costs. Not that the authorities belleve in such things, you understand.
+
+Other strange reported sights include small 'alien' looking creatures who seem to be connected in some way with the Eggus Horribilus, sightings of these are unconfirmed as all scientific expeditions to investigate these rumours have failed to return. They could be dangerous!
+
+Scattered throughout the planet are moving portals, nicknamed Swirlyports. These unusual objects float gently through the subterranean world.
+
+=PAGE 52=
+If a digger is caught in one of these he is instantly transported to a random area in the zone. The religious zealots of the Habbish are convinced that the Swirlyports are the spiritual remains of those Habbish who have not gained full enlightenment and are destined to wander the Planet Zarg in their present unfulfilled state. Other less spiritually minded diggers put them down to yet another wonder of this strange planet, and do not seek an explanation for their existence. A much more sensible approach, we think.
+
+Large areas of the planet remain uncharted and largely undiscovered, and for this reason the above details are no more than current intelligence. So take heed and be aware that there is always more than meets the eye.
+
+=PAGE 53=
+THE MINING STORE
+
+A wide variety of mining equipment is available in the Mining Store. All the stock has been chosen by a veteran miner with detailed knowledge of the dangerous conditions underground. The majority of the equipment was bought at knockdown prices from a rocket boot sale on a small Earth territory called Britain, where mining is now a distant memory.
+
+When entering the Mining Store, the affable shopkeeper is only too happy to guide you through the buying process. His stock book contains prices and descriptions of all equipment in stock. A hologram of each piece of
+
+=PAGE 54=
+equipment automatically appears to enable the buyer to view his potential purchase.
+
+To choose a particular item, simply click on the appropriate symbol and its price will be automatically debited from your CASH account.
+
+i. Economic conditions can cause these prices to fluctuate dependent on availability of products.
+
+ii. The Management reserve the right to change everything and anything at anytime and without warning.
+
+=PAGE 55=
+MINING EQUIPMENT
+
+Flood gates...
+
+Price: 80 credits.
+Weight: 10 groads.
+
+General Information: Flood gates can be opened or closed only by their installers. Extremely useful in areas with flash-flood dangers. Can be used to secure mining operations from rival diggers. Flood gates are extremely resilient to pressure and can withstand most digging machines, but they can be opened by large amounts of explosives
+
+=PAGE 56=
+Telepole...
+
+
+
+Price: 260 credits.
+Weight: 12 groads.
+
+General Information: Possibly THE most vital piece of equipment for any digger. The telepole allows its user to travel between telepoles instantly. At the beginning of mining operations, each race of diggers is supplied with a teleport. Habbish can use any of the other diggers' telepoles. Other diggers can only use their telepoles.
+
+=PAGE 57=
+Train Track...
+
+
+
+Price: 10 credits.
+Weight: 3 groads.
+
+General Information: Individual sections of train track are quite short, but are provided in lengths of 5. The weight given is for a pack of 5. Track must be positioned correctly. Once laid in position, it forms a permanent bond with the ground and cannot be moved, nor can it be dug through.
+
+=PAGE 58=
+Automatic Mine Cart...
+
+
+
+Price: 100 credits.
+Weight: 8 groads.
+
+General Information: An ingenious self-propelling and self-steering mine cart capable of holding large amounts of minerals. Ideal for quick transport of diggers or minerals between locations.
+
+=PAGE 59=
+Small Tunnelling Machine...
+
+
+
+Price: 150 credits.
+Weight: 8 groads.
+
+General Information: Cordless machine. Nicknamed 'the mole', this tunnelling machine is light and portable. Drills many times quicker than the fastest spade-wielding digger.
+
+=PAGE 60=
+Single Bridge Bit...
+
+
+
+Price: 25 credits.
+Weight: 3 groads.
+
+General Information: Invaluable item to bridge streams and rivers. 
+Extremely strong, can take heavy loads. Bridge bit must be securely anchored on firm ground. Bridges are vulnerable targets - caution must be exercised when crossing them.
+
+=PAGE 61=
+Inflatable Boat...
+
+
+
+Price: 60 credits.
+Weight: 5 groads.
+
+General Information: Extremely durable crafts. Carrying capacity is limited to one digger. Unsuitable for rough seas or long voyages.
+
+=PAGE 62=
+Vertical Digger...
+
+
+
+Price: 170 credits.
+Weight: 10 groads.
+
+General Information: Nicknamed 'the corkscrew' because of its drilling action. This machine can only be used to dig vertically downwards. Once started, the 'corkscrew' continues drilling automatically for a set period of time or until it hits an obstacle. Beware using this equipment in watery areas.
+
+=PAGE 63=
+Large Tunnelling Machine...
+
+
+
+Price: 230 credits.
+Weight: 11 groads.
+
+General Information: Better known as the 'Monster' this machine is a formidable digging tool.
+Able to dig through rocks extremely quickly. Extreme caution should be exercised when operating the 'Monster'. Point at surface to be drilled and start up. Do not stand in front of the 'Monster' at any time.
+
+=PAGE 64=
+Explosives...
+
+
+
+Price: 20 credits.
+Weight: 4 groads.
+
+General Information: WARNING: Handle with care.
+Vital equipment for blasting through solid rocks or for entering a rivals' mine.
+There is very little margin for error when using explosives, mistakes are often fatal!
+
+=PAGE 65=
+Lift...
+
+
+Price: 220 credits.
+Weight: 12 groads.
+
+General Information: Extremely useful for transporting large amounts of minerals, equipment or diggers between successful seam and mine head. Once in position, the lift is permanently sited and cannot be moved to another location. Lift must be installed correctly - the head block at the top of the lift and the foot block at the bottom MUST be firmly anchored in a block of plain earth. Without these elements in the correct position, the lift will refuse to function.
+
+=PAGE 66=
+TNT Map...
+
+
+
+Price: 215 credits.
+Weight: 3 groads.
+
+General Information: Probably the most useful item a digger can have, apart from the guide! Utilising the special abilities of TNT paper, the map shows the entire zone with all its features and is constantly updated.
+
+=PAGE 67=
+First Aid Kit...
+
+
+
+Price: 60 credits.
+Weight: 5 groads.
+
+General Information: Once purchased, the healing powers of the kit will slowly replenish the stamina of the digger holding it. It is possible to give the kit to another digger who may benefit from any remaining 'medicine'.
+
+=PAGE 68=
+ZARGON BANK
+
+Recently strengthened by a merger with the Badland Bank, the Zargon Bank has gone from strength to strength and has expanded its operations to include stock market facilities. The Zargon Bank now controls all money transactions on the planet and has devised a savings plan for all its customers. The slightly unusual thing about this plan is that it is mandatory.
+
+When a digger opens a current CASH account, the bank opens a savings STASH account for that customer. The bank will then automatically transfer a percentage of all CASH and save it in the STASH account.
+
+=PAGE 69=
+Money cannot be taken from the STASH account until a digger wishes to leave the planet.
+
+A Bank spokescreature, explained "It's an insurance policy against customers absconding from the planet and leaving us with debts."
+
+When a mining operation is first started, the Bank is quite prepared to make a loan of 100 credits to the Master Miner. However, the Master Miner must repay the loan at the end of each successful digging operation within a zone.
+
+=PAGE 70=
+The Bank is then prepared to make up any deficit that a Master Miner may have, when starting the next Zone, to ensure that they have at least 100 credits. Obviously, if the Master Miner has more than 100 credits already, then they will not require the services of the Bank in providing a loan.
+
+The Bank also operates a generous Trade-in policy for capital equipment, (lifts, mining machines, etc). Assuming a Master Miner is successful in completing a mining area, they would not wish to leave behind all the equipment purchased to complete their operations. Therefore, the Bank arranges for its valuers to visit the mine, remove the equipment, and pay about 75% of its value, assuming it is in a salvageable condition, to the Master Miner. 
+
+=PAGE 71=
+This ensures that the Master Miner sees some return on his investment in equipment. This amount is carried forward without further deductions when spending on the next zone. Also the Bank makes an extremely large profit selling the equipment as new back to other mining operations, but of course that is only a vicious rumour spread about by disgruntled, bankrupt miners.
+
+=PAGE 72=
+ZARGON STOCK MARKET
+
+The Zargon Stock Market follows the rules of supply and demand like all other stock markets. It is linked to a network of other markets throughout the galaxy, as a result mineral trading and mineral prices are often affected by dealings and incidents on other planets.
+
+Above the bank tellers is a display showing the minerals or jewels currently being traded by that teller. Selecting the display shows you the value for that mineral or jewel. Selecting the teller will enable you to sell any mineral or jewel that you may have.
+
+=PAGE 73=
+No other minerals or jewels will be bought at that time but the bank's dealing interests are flexible and it will buy other minerals at other times. Prices too are constantly changing in response to the law of supply and demand. For example: a big find of gold will flood the market and lower the gold's value.
+
+One precious stone always retains its value; however, Jennite, a pink jewel, is extremely rare and hence very valuable and so you will find that any of the tellers will be keen to trade in it at all times.
+
+=PAGE 74=
+ZARGON MINING HISTORY
+
+The history of the planet Zarg is as colourful as the jewels that have been mined from below its surface. Its legendary riches have attracted an enormous number of space jetsam and flotsam, diggers, bounty hunters and other get rich quick merchants.
+
+Unfortunately, the planet does not give up its wealth easily and very few have left richer than when they arrived. Indeed, many have not left at all. The cause of Zarg's wealth is also the cause of many mining problems. The underground riches are caused by violent volcanic and tectonic activity that convulse the planet for eight months a year.
+
+=PAGE 75=
+While this regenerates mineral wealth below the surface, it destroys most structures above ground. The remains of many lost cities and civilisations are believed to be deep underground, where they were swallowed up by the planet's upheavals.
+
+=PAGE 76=
+DAYLIGHT ROBBERY
+
+The Zargon Bank has been the subject of many attempted robberies. The most successful robbery was carried out by the legendary jewel thief Larson E.
+
+Wearing a disguise and relying on sharp wits, Larson E. posed as a trouble shooter sent by the President of Interplanetary Banks Inc to check their security systems. So convincing was he that the staff gave him a guided tour, showing their alarms and giving him code numbers.
+
+=PAGE 77=
+That night the bank robber returned to make good use of the information. When the staff opened up in the morning they found the vaults empty and the following note.
+
+"It wasn't me,
+It was D.A. Lite & Rob Berry.
+He he he,
+Thanks for the rocks suckers."
+
+Larson E.
+
+=PAGE 78=
+THE CRASH OF '94
+
+Also known as Black Tuesday (not to be confused with blank Tuesday when all the dealing systems failed - a F'Targ was later sacked for taking micro chips from machines. His excuse "they're for my collection" was deemed unacceptable) the bank was rocked to its foundations when a runaway 'Monster', digging machine smashed into the underground vaults.
+
+Millions of credits went missing and the thieves were never traced, although for the entire following month no Grablin was seen vertical.
+
+=PAGE 79=
+Ancient Mining Advice and Player Tips...
+
+Past digging expeditions have often returned with records of what appears to be ancient mining graffiti etched into cavern walls. The apparent purpose of the graffiti being to inform and advise miners who may follow in the artist's footsteps.
+
+=PAGE 80=
+The key points being:
+
+- If you are impatient for riches you will reap more by mining in strips than deep shafts.
+
+- Use bridges wisely as they can not only cross water but will empower you to jump higher and further.
+
+- Don't exhaust yourself trying to dig through the immovable, blow the darn thing out with explosives, but mind you don't flood yourself in the process. However you can't blow an escape route out of the zone.
+
+=PAGE 81=
+- Blood lust and killing may wipe out your trade; the Zargan Bank trades in Zogs not bodies, so dig for gems not revenge.
+
+Other than this sound advice you would be well advised to:
+
+- Save the game every time you have completed a zone.
+
+- Always trade jewels at the bank immediately to maximise your wealth against that of your opponent, and to prevent theft of jewels below ground.
+
+- Always be mindful of the capital value of all equipment. They can prove extremely useful as assets to be traded to start a new zone.

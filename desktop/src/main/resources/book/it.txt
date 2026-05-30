@@ -1,0 +1,676 @@
+=PAGE 1=
+IL LIBRO DI ZARG
+
+Tale libro contiene informazioni riguardo a molti aspetti del pianeta Zarg e fornisce dettagli indispensabili per chiunque desideri intraprendervi operazioni di scavo. Tali informazioni si trovano nei capitoli corrispondenti. Per ottenere le informazioni necessarie, fare clic sul titolo del capitolo corrispondente e la pagina scelta apparirà sullo schermo. Nel margine sinistro del libro vi sono alcuni pulsanti che consentono di andare alla pagina desiderata.
+
+=PAGE 2=
+TITOLI DEI CAPITOLI
+
+INFORMAZIONI SUL LIBRO
+COME AVVIARE DIGGERS (OPZIONI DI GIOCO)
+IL PIANETA ZARG e IL MITICO 412
+DESCRIZIONE DELLE RAZZE DI SCAVATORI
+DESCRIZIONE DELLE ZONE
+FLORA E FAUNA
+IL NEGOZIO DEGLI SCAVATORI
+L'EQUIPAGGIAMENTO DEGLI SCAVATORI
+LA BANCA DI ZARG
+LA BORSA DI ZARG
+STORIA DELLE ATTIVITÀ DI SCAVO SU ZARG
+
+=PAGE 3=
+INFORMAZIONI SUL LIBRO
+
+Il Libro di Zarg è molto facile da usare. È fatto di una sostanza rivoluzionaria chiamata TNT che consente di visualizzare le pagine (vedere TNT). Di conseguenza, è sufficiente che il Libro contenga solo la copertina, un foglio di TNT e il meccanismo di controllo della TNT che consiste in 3 smeraldi tagliati e incassati nel dorso del Libro.
+
+Il primo smeraldo consente al lettore di consultare l'indice.
+Il secondo smeraldo consente al lettore di andare alla pagina successiva.
+Il terzo smeraldo consente al lettore di tornare alla pagina precedente.
+
+=PAGE 4=
+Il lettore potrà andare direttamente alla pagina desiderata premendo i pulsanti corrispondenti.
+
+Per selezionare il capitolo che si vuole leggere basta posizionarsi sul rispettivo titolo. Ciò consente di accedere alla prima pagina del capitolo scelto.
+
+TNT
+
+Il Libro di Zarg è fatto di una sostanza simile alla carta detta TNT (Transistor Neurali Testurizzati).
+
+=PAGE 5=
+Il processo di creazione di tale sostanza è cosi spaventosamente complicato che può essere compreso appieno solo dagli Slorghi dotati di tre cervelli che popolano la Grande Casa dei Mille Pensatori Mormoranti sul pianeta Cerebralis; quindi non verrà tentata qui alcuna spiegazione in merito. Basti sapere che, comunque venga creata, la TNT ha avuto effetti impressionanti, o addirittura rivoluzionari, a detta di alcuni (bisogna riconoscere, però, che vi sono persone, solitamente con la faccia ricoperta di peli sospetti e con un disco dimostrativo registrato male in tasca, che vanno in giro raccontando cose strane), su tutti i tipi di libri.
+
+La TNT esercita tre effetti fondamentali facili da spiegare.
+
+=PAGE 6=
+A. Un foglio di TNT può contenere un numero infinito di parole, il che consente di ridurre lo spessore dei libri ad un'unica pagina.
+
+B. Quando il lettore tocca un foglio di TNT, il suo cervello viene analizzato per valutarne le capacità elocutorie e di lettura. In una frazione di nanosecondo, il testo viene presentato nella lingua preferita del lettore.
+
+C. Se viene usato un inchiostro speciale per disegnare su una pagina alla TNT, quando si apre il libro a tale pagina la figura si muove.
+
+=PAGE 7=
+Davvero molto appariscente, come rivelano i risultati di un sondaggio condotto a caso tra i lettori per verificare le reazioni riguardo alla TNT.
+
+"Una novità priva di senso. Queste maledette figure si muovono in continuazione. Non avrà alcun successo, torneremo ad usare penna e calamaio."
+
+"È radicale. È, come dire,... rivoluzionario. A proposito, faccio parte di un gruppo musicale, vuole ascoltare il mio nastro?"
+
+=PAGE 8=
+COME AVVIARE DIGGERS
+
+L'UFFICIO DEL CONTROLLORE
+
+Ogni volta che si inizia un nuovo gioco, si completa un livello o si termina un gioco già avviato, si ritorna all'Ufficio del Controllore. Il Controllore richiederà che sia selezionato un livello per dare inizio alle operazioni di scavo o continuare quelle già intraprese con successo.
+
+Prima di cominciare, si consiglia di leggere le sezioni riguardanti i diversi tipi di ambienti in cui è possibile trovarsi. Ciò sarà utile per organizzare gli spostamenti sul pianeta.
+
+=PAGE 9=
+La prima volta in cui si comincia a giocare, vi saranno solo due zone disponibili e occorrerà selezionarne una, "DHOBBS" o "AZERG", per le operazioni preliminari.
+Tali zone sono situate nell'angolo superiore sinistro della mappa. Se uno di tali livelli viene portato a termine con successo, sarà possibile estendere le operazioni di scavo in una zona adiacente, e iniziare, in tal modo, a spostarsi sul pianeta.
+
+Dopo aver conquistato una zona intera, economicamente o annientando l'avversario, una bandiera indicante la vittoria sarà innalzata in tale zona.
+
+Dopo aver selezionato la zona desiderata, si ritorna all'Ufficio del Controllore.
+
+=PAGE 10=
+Se si sta per cominciare un nuovo gioco, il Controllore suggerirà di scegliere una razza di scavatori in cui investire il proprio denaro.
+
+Ogni razza si distingue dalle altre per caratteristiche, obiettivi, punti di forza e punti deboli. (Consultare il capitolo riguardante le RAZZE più avanti nel Libro). Si consiglia di studiare le descrizioni delle razze prima di effettuare la scelta, perché non è consentito cambiare razza durante il gioco.
+
+Nell'area Seleziona Razza, è possibile consultare un riassunto delle caratteristiche di ogni razza; le pagine contenenti tali informazioni possono essere girate...
+
+=PAGE 11=
+...facendo clic nell'angolo destro della pagina. La selezione si effettua facendo clic in qualsiasi altro punto della pagina.
+
+Dopo aver esaminato tali criteri di selezione, si può iniziare il gioco.
+
+LA BANCA
+
+La porta sul lato sinistro del corridoio del Centro commerciale di Zarg. Per una descrizione più dettagliata circa le operazioni bancarie e la Borsa di Zarg, consultare i capitoli corrispondenti. Ecco, comunque, una breve spiegazione sul funzionamento del sistema.
+
+=PAGE 12=
+Se nel corso delle operazioni di scavo vengono rinvenuti gioielli o pietre preziose, è possibile venderli alla Banca. Selezionando l'icona Casa (vedere sul retro) si ritorna al Centro commerciale.
+
+Quando si entra nella Banca per la prima volta, al di sopra di ogni cassiere saranno indicati le pietre preziose e i gioielli che possono essere venduti. Se si dispone di gioielli di tale tipo, è possibile chiedere al cassiere qual è il prezzo di acquisto. Se il prezzo sembra buono, è possibile vendere i gioielli e il valore corrispondente verrà accreditato sul proprio Conto Corrente di Cassa.
+
+=PAGE 13=
+Se invece il prezzo non è soddisfacente, o se la Banca non acquista le pietre di cui si dispone, si può lasciare la Banca e ritornarvi successivamente per vedere se viene offerto un prezzo migliore o se è possibile vendere i preziosi.
+
+CARICARE & SALVARE
+
+Tra due zone distinte, è possibile salvare il gioco o caricarne uno già cominciato. Ciò si può fare quando ci si trova alla scrivania del Controllore. Se si seleziona la cassetta della posta in entrata, si ha la possibilità di salvare il gioco in quel punto o di caricarne uno già cominciato.
+
+=PAGE 14=
+ICONE DI CONTROLLO
+
+
+Spostamento del personaggio
+
+Scavare
+
+Casa                                                       (disponibile solo alla base)
+
+STOP
+
+Cerca
+
+Teletrasporto
+
+=PAGE 15=
+Salta
+
+Vai a destra
+
+Aspetta
+
+Corri a sinistra
+
+STOP
+
+Corri a destra
+
+Torna al menu principle
+
+Vai a sinistra
+
+=PAGE 16=
+
+Istruzioni di scavo
+
+
+Raccogli
+
+
+Posa e registra nell'inventario
+
+
+Cerca
+
+
+Spostati tra i telepali
+
+=PAGE 17=
+                           FINESTRA DI CONTROLLO
+Conto di cassa                Pietre preziose raccolte
+
+
+
+¶                    Resistenza             Chi sta vincendo
+¶                           (La bandiera verde rappresenta il computer.
+¶                                La bandiera rosa rappresenta l'utente)
+Condizione dei singoli scavatori
+¶     Pericolo OK Annoiato Noia Morto
+¶                                    ¶           Stato scavatori   Libro elettronico
+
+
+¶                                                                        ¶                  Posizione
+Scavatore selezionato  Selezione della macchina        scavatori
+
+=PAGE 18=
+DESCRIZIONE DELLE CARATTERISTICHE DELLE RAZZE
+
+Resistenza                              Aggressività
+
+Forza                                        Poteri speciali
+
+Pazienza                                   Potere di teletrasporto
+¶                                                         (solo gli Habbish)
+Volocità di scavo
+
+Intelligenza                             Velocità di guarigione
+¶                                                  doppia (solo i Fitarg)
+
+=PAGE 19=
+IL PIANETA ZARG
+
+Vi sono molte leggende sulla ricchezza mineraria del pianeta Zarg. Il sottosuolo abbonda di minerali e pietre preziose, quali diamanti, rubini, smeraldi e oro, ma la devastante attività vulcanica che generò tale ricchezza, diede origine anche ad una grande quantità di pericoli e insidie. Di conseguenza, scavare sul pianeta Zarg comporta enormi rischi. I primi cercatori, spinti da cartelloni pubblicitari spaziali su cui compariva la scritta 'qui abbondanza di tesori', perirono a migliaia.
+
+=PAGE 20=
+Un altro pericolo che i cercatori dovevano affrontare erano le lotte tra razze rivali di scavatori e l'anarchia generale che regnava sul pianeta. Inoltre, le numerose operazioni di scavo non controllate stavano danneggiando la stabilità del sottosuolo e voragini enormi si formavano all'improvviso.
+
+Le autorità del pianeta decisero di adottare provvedimenti al fine di risolvere tali problemi. Venne consentito di scavare solo un mese all'anno, a cominciare dal giorno 412. Per i restanti 17 mesi, le operazioni di scavo erano vietate.
+
+=PAGE 21=
+Le autorità, oltre ad adottare la legge del mitico 412, regolarono e formalizzarono le procedure di scavo sul pianeta. Le seguenti regole sono ora in vigore:
+
+1. Solo cinque razze di scavatori sono autorizzate a scavare sul pianeta.
+2. Ogni scavo deve essere registrato presso il Centro commerciale minerario di Zarg.
+3. Tutti i minerali dissotterrati devono essere venduti alla banca di Zarg.
+4. Allo scopo di promuovere una sana concorrenza, due razze di scavatori sono autorizzate a scavare in ogni area del pianeta.
+
+=PAGE 22=
+DESCRIZIONE DELLE RAZZE
+
+HABBISH...
+
+Si tratta di una razza enigmatica
+ed introversa i cui componenti 
+pare siano assai intelligenti; si
+dice che abbiano sviluppato poteri
+speciali di transporto via telpalo.
+Queste creature incappucciate sono
+la razza più debole e benché siano in grado di scavare a lungo, sono assai impazienti e si stufano rapidamente di scavare preferendo, non appena possibile, rubacchiare i preziosi rinvenuti da altri.
+
+=PAGE 23=
+Gli Habbish rappresentano un ordine mistico guidato dal Capo Supremo di nome Habborg, un esaltato che ha ordinato ai suoi seguaci di costruire in suo onore un tempio favoloso, costellato di oro e pietre preziose. Gli Habbish hanno iniziato i lavori, ma il denaro sta per venire meno. Devono trovare più pietre preziose possibile per portare a termine la costruzione del tempio e ripagare il loro creditore galattico, il terribile Thungurs che brandisce la mazza da baseball.
+
+=PAGE 24=
+Gli Habbish osservano un calendario assai particolare e in alcuni momenti imprevedibili e spesso assai inopportuni, interrompono qualsiasi attività per raccogliersi in cerchio e intonare inni in onore del Capo Supremo Habborg. Si demoralizzano facilmente se gli scavi non fruttano e si inchinano dinanzi al loro capo implorando perdono quando non trovano pietre preziose.
+
+=PAGE 25=
+GRABLIN...
+
+Si tratta di una razza nata per
+scavare. Sono in grado di scavare
+molto velocemente e a lungo, senza
+mai fermarsi. La loro corporatura
+minuta li rende molto agili 
+all'interno delle miniere,
+consentendo loro di penetrare in
+passaggi assai stretti e lavorare in tunnel molto bassi. Per quanto forti, non sono ottimi lottatori e possono facilmente essere sconfitti dal Quarrior.
+
+=PAGE 26=
+L'unica debolezza dei Grablin è il fatto che non possono rinunciare ad una bevanda micidiale chiamata Grok.
+Benché si dica che abbia un "sapore disgustoso" e un odore "peggiore di quello dell'alito dello Scabrosauro sputafuoco che vive negli stagni di viscidume vorticoso di Sulfuria" e che sarebbe "più utile come scudo di difesa contro un attacco termonucleare che come bevanda", i Grablin non possono farne a meno.
+
+=PAGE 27=
+Purtroppo, dal momento che gli ingredienti che compongono il Grok (troppo disgustosi per essere menzionati) sono estremamente costosi, i Grablin hanno costantemente bisogno di soldi. Il loro fine ultimo è di accumulare abbastanza ricchezza per costruire una distilleria propria. Tuttavia, dati gli sgradevoli effetti collaterali derivanti dalla distillazione della bevanda, dovranno prima acquistare un pianeta deserto su cui costruire la distilleria.
+
+=PAGE 28=
+QUARRIOR...
+
+Si tratta di una razza bellicosa
+paragonabile a veri diamanti grezzi.
+I Quarrior iniziarono a cercare
+minerali nelle cave di pietre prima di
+intraprendere scavi nelle minere e in
+superficie.
+
+I Quarrior, che sono la razza più forte, sono anche sabotatori provetti e molto esperti nell'uso della dinamite. Tuttavia, non si sono ancora abituati alle scomode condizioni di lavoro; si affaticano rapidamente e scavano lentamente. Sono estremamente fidati e pazienti, ma privi di iniziativa.
+
+=PAGE 29=
+I Quarrior sono completamente al verde, poiché sono stati recentemente truffati da un venditore di armi di seconda mano. La loro ambizione consiste nel costruire un accampamento fortificato in cui possano allenarsi nel tiro e migliorare la loro capacità di scavare, al sicuro dai nemici.
+
+=PAGE 30=
+FITARG...
+
+Si tratta di una razza di agili
+scavatori estremamente curiosi e
+collezionisti di pezzi di metallo.
+Hanno un desiderio insaziabile di
+costruire oggetti con i rottami che
+raccolgono in continuazione. Di
+conseguenza, le loro construzioni e
+macchine sono tutte rattoppate e
+dalla linea non ben definita.
+
+=PAGE 31=
+I Fitarg sono gli scavatori più veloci dopo i Grablin, ma sono in grado di scavare più a lungo di tutti gli altri. Scavano volentieri, ma vengono facilmente distratti da oggetti in grado di attirare la loro attenzione. Al di fuori delle minere, si cacciano spesso nei guai a causa del loro desiderio di collezionare. Non sono particolarmente aggressivi né capaci di lottare, ma se vengono feriti impiegano la metà del tempo a guarire rispetto a tutti gli altri.
+
+L'ambizione dei Fitarg consiste nell'accumulare abbastanza denaro per costruire il Museo delle Meraviglie di Metallo (soprannominato malignamente il Rottamaio), in cui intendono conservare rottami storici e sculture di natura insolita e istruttiva.
+
+=PAGE 32=
+FLIMMER...
+
+Rimangono pochissimi segni di questa razza di scavatori timidi e amanti della pace che scomparve senza lasciare traccia dalla faccia del pianeta. Ricordati come i migliori scavatori in assoluto, si narra che i Flimmer abbiano deciso di smettere di scavare dopo che il loro entusiasmo per tale attività si spense in seguito ad una stagione particolarmente estenuante. Dopo essersi recati per l'ultima volta alla Banca di Zarg, dove rinunciarono a tutti i beni terreni, e dopo aver gettato i loro averi oltre il bancone, provocando una corsa ai diamanti che sconvolse il mercato galattico, si dispersero per il pianeta ... e scomparvero.
+
+=PAGE 33=
+Dove si trovino attualmente i Flimmer rimane un mistero, benché i vecchi racconti dei minatori narrino di sguardi fugaci di timide creature che assomigliano ai Flimmer. Molte di tali storie sono frutto di dosi eccessive di Grok, ma si crede ancora che in un angolo remoto del pianeta, molti metri al di sotto della superficie, vivano i discendenti di tali scavatori. Si consiglia di tenere gli occhi ben aperti scavando. Chissà, quell'ombra fugace, quello sguardo appena intravisto in un tunnel buio, sarà forse un Flimmer?
+
+=PAGE 34=
+DESCRIZIONE DELLE ZONE
+
+Prateria - Zona pianeggiante con fiumi che solcano i prati verdeggianti. Nel sottosuolo vi sono altri fiumi, caverne e piccole quantità di rocce impenetrabili. Studi recenti hanno rivelato la presenza di resti fossilizzati di grandi creature di origine sconosciuta.
+
+Foresta/Giungla - Zona prevalentemente pianeggiante caratterizzata da fiumi sinuosi e piccoli laghi. Il suolo è molto fertile e consente la crescita di alberi giganteschi e altissimi. Le radici di tali alberi raggiungono lunghezze eccezionali e penetrano in profondità.
+
+=PAGE 35=
+Una volta che tali radici sono cresciute le une intorno alle altre, formano spessi grovigli che è impossibile rimuovere o penetrare scavando.
+
+Le bocche delle miniere dovrebbero essere situate in punti abbastanzi lontani dagli alberi in modo da evitare di incontrare tall radici. In questa zona abbondano strane storie riguardanti la vita delle piante, ma non sono ancora state trovate prove che ne confermino l'autenticità.
+
+Deserto Arida - Zona di Zarg caratterizzata da sabbie mobili e dune. Sono evidenti gli effetti dell'erosione. Enormi formazioni rocciose sono state sepolte dalla sabbia e compresse in modo da formare terreni impervi.
+
+=PAGE 36=
+Al di sotto della sabbia si estendono enormi strutture cristalline dal colori brillianti. Esistono anche laghi e sorgenti d'acqua sotterranei.
+
+Ghiacci - Zona freddissima caratterizzata da mari glaciali costellati da iceberg. Occorre essere estremamente prudenti quando si scava a tali livelli a causa del pericolo di inondazioni, specialmente in presenza di iceberg.
+
+Isole - Zona formata da un vasto arcipelago di isole che circondano un grande oceano. Tutte le isole si congiungono nelle profondità marine per formare un'enorme catena montuosa sottomarina.
+
+=PAGE 37=
+Montagne - Zona caratterizzata da cime frastagliate e pendii rocciosi poco sicuri che offrono scarsi spazi adatti per scavare. Tuttavia, trale montagne vi sono ampie grotte che offrono opportunità migliori.
+
+Al di sotto della superficie rocciosa vi sono depositi di pietre dure che rendono gli scavi impossibili in alcune zone. È anche possibile trovare sorgenti d'acqua sotterranee.
+
+Terreno roccioso - Zona che assomiglia al Grand Canyon, caratterizzata da numerosi strapiombi, precipizi e formazioni rocciose precarie. Al di sotto della superficie vi sono vaste aree di roccia impenetrabile.
+
+=PAGE 38=
+In prossimità della superficie l'acqua scarseggia, ma più in profondità abbondano caverne ricche d'acqua. I corsi di fiumi prosciugati da lungo tempo hanno creato una serie di grotte e passaggi tra i vari strati di roccia. Si crede che in tale livello vi siano città perdute, forse abitate dai fantasmi dei precedenti occupanti.
+
+=PAGE 39=
+FLORA E FAUNA
+
+In seguito alla scomparsa dell'intera spedizione del '95, guidata da Frinklin, gli studi antropologici e botanici sul pianeta Zarg sono stati, purtroppo, interrotti. Di conseguenza, non esistono resoconti esaurienti circa la flora e la fauna di Zarg (gli appunti e le fotografie che seguono sono il frutto di resoconti di professionisti e di testimonianze raccolte) e sicuramente esistono altre specie animali e vegetali sul pianeta. Chiunque disponesse di ulteriori informazioni è pregato di scrivere al Professor S. Trepitoso, Torre dei Rampicanti, Istituto di Vegetazione Galattica di Angelpiero.
+
+=PAGE 40=
+Triffidus Carnivorus...
+
+Vive nella giungla e nelle foreste
+dove cresce in mezzo ad altri alberi
+e piante.
+
+Pianta carnivora pericolosissima,
+dall'appetito insaziabile. Èfacilmente
+riconoscibile per l'insolito colore delle foglie.
+
+Dopo essere stato catturato ed esaminato mediante raggi infrarossi, lo stomaco di un esemplare rivelò contenere la guida di un principiante e un paio di occhiali simili a quelli del Dr. Frinklin.
+
+=PAGE 41=
+Fungus Caleidoscopus...
+
+Questi funghi, che possono essere
+trovati in superficie in diversi
+luoghi, crescono in grossi grappoli.
+Sono facilmente individuabili a causa
+della grande cappella rossa a punti
+bianchi.
+
+I risultati di uno studio scientifico hanno dimostrato che gli effetti provocati dall'ingestione di tale fungo possono variare da individuo a individuo. Alcuni muoiono semplicemente, altri raddoppiano la propria forza, mentre altri ancora sembrano frastornati e parlano confusamente di giraffe rosa.
+
+=PAGE 42=
+Stegosauro...
+
+
+
+
+
+
+
+Grande dinosauro che vive in caverne sotterranee. È dotato di pelle color sabbia e di due corni. Di indole generalmente docile, gli stegosauri attaccano se provocati o se si sentono in pericolo. Nei tunnel stretti, lo stegosauro è in grado di annientare i nemici.
+
+=PAGE 43=
+Rotorisauro...
+
+Particolare tipo di dinosauro che vive nei livelli sotterranei, ma che di tanto in tanto vaga sulla superficie del pianeta. Benché sia generalmente piuttosto mansueto, se provocato o aggredito è in grado di infliggere gravi danni agli aggressori.
+
+Velocirapitor...
+
+Dinosauro sorprendentemente feroce che attacca anche senza essere provocato. Detesta la vista di quasi ogni altra creatura e, nonostante non raggiunga dimensioni imponenti, è in grado di colpire con la forza di uno stegosauro.
+
+=PAGE 44=
+Occorre evitarlo ad ogni costo. Se lo si incontra, è opportuno scappare il più velocemente possibile o attirarlo verso le miniere degli avversari e fuggire.
+
+=PAGE 45=
+Ovus Horribilis...
+
+
+
+
+
+
+
+
+
+Di origine sconosciuta. Le uniche notizie che se ne hanno sono state fornite da un minatore, ora in pensione. Ecco il suo resoconto:
+
+=PAGE 46=
+"È stato terrificante. Il Capo ci aveva detto di scavare in quel pezzo di roccia. Ebbene, non mi vergogno a dirlo, non mi piaceva neanche un po'. C'era qualcosa di strano, sapete... Comunque, cominciammo a scavare e ci ritrovammo all'interno di una caverna. Mi guardai intorno facendo luce con la torcia, ma sembrava vuota. "Andiamo, Bolbo", dissi. "Beviamoci un sorso di Grok". Ma lui non venne, aveva visto quell'uovo orribile. "Lascialo stare", gli dissi, ma non mi diede retta. Lo tirò su e quell'essere gli saltò addosso, ooh che cosa spaventosa, e lo assorbì dentro di sè. Non avevo il coraggio di guardare. Mi voltai e corsi via. Fu una cosa tremenda, dov'è quella bottiglia..?"
+
+=PAGE 47=
+Mammiferi lanuti...
+
+
+
+
+
+
+
+
+
+Grandi mammiferi che si ritiene vivessero su Zarg circa un milione di anni fa. I resti congelati di un esemplare sono stati ritrovati un anno fa e altri potrebbero essere rinvenuti allo stato fossile nelle zone dei ghiacci.
+
+=PAGE 48=
+La carne dei mammiferi lanuti è stata mangiata dagli esploratori della regione Artica in preda alla fame:
+
+"Mnmn, un attimo solo ... che smetto di mnmnmn... masticare..."
+"Penso che il vegetarianismo stia per acquisire un nuovo seguace."
+"Hommm, hommm, Capo Habborg, hommm, hommm."
+
+=PAGE 49=
+Pesci...
+
+
+
+
+
+
+
+
+Si crede che esistano molte specie di pesci. Tuttavia, le storie dei pescatori non sembrano corrispondere alla realtà. Ben pochi esemplari sono stati portati all'istituto ed è stato impossibile fare stime accurate delle dimensioni di tali animali.
+
+=PAGE 50=
+Anche quanto si narra a proposito del feroce "picosauro" deve essere preso con le molle (forse coltello e forchetta sarebbero più comodi).
+
+=PAGE 51=
+Lombrichi di terra...
+
+
+
+
+
+
+
+Grossi animali di genere oscuro. Si pensa che tali creature timide vivano nelle profondità del pianeta: è possibile verdele solo di rado e non si conosce granchè circa il loro comportamento. Qui di seguito è riportato il resoconto di un Quarrior che ha avuto occasione di incontrare un lombrico di terra.
+
+=PAGE 52=
+"Ci stavamo occupando del nostro lavoro, scavando senza far rumore (beh, per quanto ciò sia possibile quando si usa la dinamite), e all'improvviso la terra iniziò a spostarsi sotto ai nostri piedi. Devo confessare che, per un attimo, mi sentii confuso; ebbi appena il tempo di pesare prima di cadere all'indietro e battere la testa. Per fortuna, ciò sembrò essere di aiuto mi resi conto che che si trattava di uno di quegli ernomi vermi. Sia chiaro che non avevo paura; afferrai una pala e stavo per affrontarlo... 'Avanti', lo incitai, ma strisciò via verso il tunnel e scomparve. Comunque, penso siano dei gran fifoni..."
+
+=PAGE 53=
+Avvistamenti misteriosi!
+
+Nel corso degli anni, sono circolate voci circa strani esseri eterei che popolano le grotte nelle viscere del pianeta Zarg. I minatori che sono riusciti a risalire in superficie e che hanno avuto modo di raccontare le loro storie, parlano di fantomatiche apparizioni che si muovevano lentamente attaccando il gruppo e uccidendo gli uomini. Altri racconti narrano di creature simili a scavatori dai movimenti rapidissimi che piombavano giò dai soffitti di grandi grotte e uccidevano con destrezza. Secondo le storie che vengono raccontate nel numerosi bar del pianeta, si tratta dei fantasmi dei minatori che furono lasciati morire, mentre gli Zombi sono li risultato...
+
+=PAGE 54=
+...dei contatti avvenuti fra tali fantasmi e scavatori viventi. È consigliabile evitare ad ogni costo tali presunte apparizioni. Capite bene che le autorità non possono permettersi di credere a certe cose.
+
+Altre strane presunte apparizioni riguardano piccole creature che sembrano provenire da un altro pianeta, e che forse sono connesse con l'Ovus Horribilis. Gli avvistamenti di tali creature non hanno ancora avuto conferma, dal momento che tutte le spedizioni scientifiche intraprese in merito sono fallite. Tali creature potrebbero essere pericolose!
+
+=PAGE 55=
+Sparpagliati su tutto il pianeta vi sono dei portali mobili, soprannominati Vortiporte. Tali oggetti curiosi galleggiano dolcemente nel mondo sotterraneo. Se uno scavatore viene raccolto da uno di questi, viene immediatamente trasportato in un'area qualsiasi della zona. I fanatici religiosi della razza degli Habbish sono convinti che le Vortiporte siano i resti spirituali deoli Habbish che non hanno ottenuto la piena redenzione e che sono destinati a vagare per il pianeta Zarg in tale condizione. Altri scavatori non particolarmente interessati alle questioni spirituali ritengono si tratti semplicemente di una delle numerose stranezze del pianeta e non si preoccupano di trovare una spiegazione in merito. Riteniamo che questo secondo punto di vista sia molto più sensato.
+
+=PAGE 56=
+Vaste aree del pianeta non sono ancora state esplorate, e per tale motivo le informazioni succitate non sono altro che conoscenze comuni. Quindi prestate attenzione perché c'è sempre qualcosa di nuovo da scoprire.
+
+=PAGE 57=
+IL NEGOZIO DEGLI SCAVATORI
+
+Nel negozio degli scavatori è possibile trovare un'ampia gamma di equipaggiamenti. Tutti gli articoli sono stati scelti da uno scavatore veterano con una conoscenza dettagliata delle pericolose condizioni di lavoro sotterranee. Buona parte di tali equipaggiamenti è stata acquistata a prezzi stracciati ad una grande svendita tenutasi in un piccolo angolo del pianeta Terra chiamato GranBretagna, in cul le minere rappresentano ormai un lontano ricordo.
+
+Quando si entra nel negozio, l'affabile commesso è più che felice di assistere l'acquirente nella scelta.
+
+=PAGE 58=
+Il suo listino contiene i prezzi e le descrizioni di tutti gli equipaggiamenti disponibili in magazzino. Un ologramma di ogni articolo appare automaticamente per permettere al cliente di vedere esattamente di cosa si tratta prima di concludere l'acquisto.
+
+Per scegliere un articolo, fare clic sul simbolo corrispondente e il prezzo sarà automaticamente addebitato sul conto di cassa.
+
+i. Le condizioni economiche possono provocare variazioni di prezzi in base alla disponibilità dei prodotti.
+ii. La Direzione si riserva il diritto di apportare qualsiasi modifica in qualsiasi momento senza preavviso.
+
+=PAGE 59=
+L'EQUIPAGGIAMENTO DEGLI SCAVATORI
+
+Barriere contro le inondazioni...
+
+Prezzo: 80 crediti. Peso: 10 gronde.
+
+Informazioni generali: Le barriere contro le inondazioni possono essere aperte e chiuse solo da chi le ha installate. Sono estremamente utili nelle zone in cui vi è pericolo di inondazioni improvvise. Possono essere utilizzate per proteggere le operazioni di scavo dagli avversari. Tali barriere sono molto resistenti alla pressione e in grado di tollerare gran parte dei macchinari di scavo, ma e possibile farle saltare con grandi quantità di esplosivo.
+
+=PAGE 60=
+Telepalo...
+
+
+Prezzo: 260 crediti.
+Peso: 12 gronde.
+
+Informazioni generali: Si tratta forse dell'articolo più importante dell'equipaggiamento di uno scavatore. Il telepalo consente agli utenti di spostarsi istantaneamente da un telepalo all'altro. All'inizio delle operazioni di scavo, a ciascuna razza di scavatori viene fornito un sistema di teletrasporto. Gli Habbish possono utilizzare i telepali di tutti gli altri scavatori, mentre le altre razze possono utilizzare esclusivamente i propri.
+
+=PAGE 61=
+Rotaie...
+
+
+
+Prezzo: 10 crediti.
+Peso: 3 gronde.
+
+Informazioni generali: Le singole porzioni di rotaie sono piuttosto corte, ma sono vendute in gruppi di cinque. Il peso succitato si riferisce ad un gruppo di cinque. Le rotaie devono essere collocate correttamente. Dopo che sono state situate in una data posizione, formano un legame permanente con il terreno e non possono più essere spostate, né è possibile scavare in mezzo ad esse.
+
+=PAGE 62=
+Locomotore automatico...
+
+
+
+Prezzo: 100 crediti.
+Peso: 9 gronde.
+
+Informazioni generali: Sofisticato locomotore semovente dotato di controllo automatico dello sterzo. In grado di contenere grandi quantità di scavatori o minerali da un luogo all'altro.
+
+=PAGE 63=
+Piccola scavatrice...
+
+
+
+Prezzo: 150 crediti.
+Peso: 8 gronde.
+
+Informazioni generali: Macchina priva di cavo elettrico usata per scavere gallerie. Soprannominata 'la talpa', è leggera e può essere transportata a mano. Scava ad una velocità assai maggiore rispetto al più veloce scavatore dotato di punta a lancia.
+
+=PAGE 64=
+Pezzo di ponte...
+
+
+
+Prezzo: 25 crediti.
+Peso: 3 gronde.
+
+Informazioni generali: Articolo dal valore inestimabile per costruire ponte su torrenti e fiumi. Molto resistente, è in grado di sorreggere pesi notevoli. I pezzi di ponte devono essere fissati saldamente su un terreno sicuro. I ponti sono bersagli vulnerabili; occorre quindi essere molto prudenti quando li si attraversa.
+
+=PAGE 65=
+Imbarcazione pneumatica...
+
+
+
+Prezzo: 60 crediti.
+Peso: 5 gronde.
+
+Informazioni generali: Imbarcazioni molto resistenti. Possono trasportare un solo scavatore alla volta. Non adatte per navigare in mare aperto o per lunghe traversate.
+
+=PAGE 66=
+Scavatore verticale...
+
+
+
+Prezzo: 170 crediti.
+Peso: 10 gronde.
+
+Informazioni generali: Soprannominato 'il cavatappi' per la sua azione di scavo. Tale macchina può essere usata solo per scavere in senso verticale. Una volta avviato, il 'cavatappi' continua a scavere automaticamente per un periodo di tempo prestabilito o fino a quando non incontra un ostacolo. Prestare molta attenzione se si utilizza tale congegno in zone con presenza di acqua.
+
+=PAGE 67=
+Grande scavatrice...
+
+
+
+Prezzo: 230 crediti.
+Peso: 11 gronde.
+
+Informazioni generali: Meglio conosciuta come il 'Mostro', tale macchina è una scavatrice formidabile. È in grado di scavare molto rapidamente tra le rocce. Quando si utilizza il 'Mostro' occorre essere estremamente prudenti. Mirare la superficie da forare e avviare il motore. Non sostare mai davanti al 'Mostro'. Questa macchina può solo scavare in avanti.
+
+=PAGE 68=
+Esplosivi...
+
+
+
+Prezzo: 20 crediti.
+Peso: 4 gronde.
+
+Informazioni generali: ATTENZIONE: maneggiare con cura. Equipaggiamento essenziale per far esplodere rocce impenetrabili o per entrare in una miniera avversaria. Quando si usano esplosivi, il margine di errore concesso è assai limitato; gli sbagli sono spesso fatali!
+
+=PAGE 69=
+Montacarichi...
+
+
+Prezzo: 220 crediti.
+Peso: 12 gronde.
+
+Informazioni generali: Molto utile per trasportare grandi quantità di minerali, equipaggiamenti o scavatori da un livello completato con successo all'ingresso della miniera. Una volta installato, il montacarichi non può più essere spostato. Il montacarichi deve essere installato correttamente: l'estremità superiore e l'estremità inferiore DEVONO essere fissate saldamente ad una porzione di terreno adatto, altrimenti il montacarichi non può funzionare.
+
+=PAGE 70=
+Mappa alla TNT...
+
+
+
+Prezzo: 215 crediti.
+Peso: 3 gronde.
+
+Informazioni generali: Probabilmente l'articolo più utile di cui uno scavatore possa disporre, a parte la guida! Sfruttando i poteri speciali della carta alla TNT, tale mappa mostra l'intera zona con tutte le rispettive caratteristiche ed è costantemente aggiornata.
+
+=PAGE 71=
+Kit di pronto soccorso...
+
+
+
+Prezzo: 60 crediti.
+Peso: 5 gronde.
+
+Informazioni generali: una volta acquistato, i poteri taumaturgici del kit reintegreranno lentamente le energie del minatore che lo tiene tra le mani. È possibile passare il kit ad un altro minatore, che può beneficiare dell'eventuale "medicina" rimasta.
+
+=PAGE 72=
+LA BANCA DI ZARG
+
+Rafforzatasi di recente grazie alla fusione con la Banca di Cattivilandia, la Banca di Zarg ha aumentato le operazioni disponibili, introducendo anche operazioni di borsa. Esercita ora il controllo su tutte le transazioni monetarie del pianeta e ha elaborato un programma di risparmio per tutti i suoi clienti. La caratteristica leggermente insolita di tale programma consiste nel fatto che è obbligatorio.
+
+Quando uno scavatore apre un conto corrente di cassa, la banca apre un conto di risparmio a nome di tale cliente. Quindi trasferisce automaticamente una percentuale del denaro presente sul conto di cassa sul conto di risparmio.
+
+=PAGE 73=
+Il denaro presente sul conto di risparmio non potrà essere prelevato fino a quando uno scavatore non decide or lasciare il planeta.
+
+Come spiega un portavoce della Banca: "Si tratta di una misura di sicurezza contro i clienti che fuggono dal pianeta lasciandoci i debiti da pagare".
+
+Quando viene intrapresa un'attività di scavo, la Banca è generalmente disposta a concedere allo Scavatore Capo un prestito di 100 crediti. Tuttavia, lo Scavatore Capo deve ripagare tale prestito al termine di ogni operazione di scavo conclusa con successo nell'ambito di una zona.
+
+=PAGE 74=
+La Banca è disposta a compensare l'eventuale deficit di uno Scavatore Capo, quando questi intraprende operazioni di scavo nella zona successiva, affinché disponga almeno di 100 crediti. Ovviamente, se lo Scavatore Capo dispone di più di 100 crediti, non sarà necessario che la Banca conceda alcun prestito.
+
+La Banca offre anche interessanti condizioni di Permuta per equipaggiamenti, montacarichi, macchinari, ecc. Quando le operazioni di scavo in una data zona vengono portate a termine con successo, lo Scavatore Capo non vuole abbandonare tutto l'equipaggiamento precedentemente acquistato.
+
+=PAGE 75=
+La Banca incarica quindi i suoi stimatori di recarsi alla miniera, rimuovere l'equipaggiamento e pagare il 75% del valore allo Scavatore Capo, a patto che le attrezzature siano in buone condizioni. Ciò consente allo Scavatore Capo di recuperare parte del denaro investito. Tale denaro, senza ulteriori deduzioni, viene utilizzato per le operazioni di scavo nella zona successiva. La Banca ottiene profitti elevatissimi vendendo l'equipaggiamento come nuovo ad altri scavatori, ma naturalmente questi sono solo pettegolezzi maligni diffusi da minatori scontenti e falliti.
+
+=PAGE 76=
+LA BORSA DI ZARG
+
+La Borsa di Zarg osserva le leggi della domanda e dell'offerta di tutti i mercati azionari. È legata ad una rete di mercati sparsi in tutta la galassia; di conseguenza, lo scambio e i prezzi dei minerali sono spesso condizionati da transazioni e avvenimenti di altri pianeti.
+
+Al di sopra di ogni cassiere appare la figura dei minerali o dei gioielli attualmente trattati. Selezionando una figura è possibile conoscere il valore del bene corrispondente. Selezionando il cassiere, è possibile vendere i minerali o gioielli di cui si dispone.
+
+=PAGE 77=
+Non sarà possibile vendere minerali di altro tipo, ma oli interessi della Banca variano e minerali di tipo diverso potranno essere venduti in un altro momento. Anche i prezzi variano di continuo, in base alla fluttuazione di domanda e offerta. Ad esempio, se viene rinvenuta una grande quantità di oro, il mercato ne risentirà e il valore di tale metallo diminuirà.
+
+Esiste, tuttavia, una pietra preziosa che non perde mai valore. Si tratta della Gennite, una pietra rosa molto rara che qualsiasi cassiere sarà sempre disposto ad acquistare.
+
+=PAGE 78=
+STORIA DELLE ATTIVITÀ DI SCAVO SU ZARG
+
+La storia del pianeta Zarg è colorita come le pietre che sono state trovate nel suo sottosuolo. Le sue ricchezze leggendarie hanno attirato innumerevoli vagabondi e perdigiorno provenienti da ogni angolo dello spazio, scavatori, cercatori di fortuna e altri mercanti attratti dall'idea della ricchezza facile.
+
+Purtroopo, i pianeta non rinuncia facilmente alla propria ricchezza e pochi sono ripartiti più ricchi di quanto non fossero al loro arrivo. Anzi, molti non sono ripartiti affatto. La causa della ricchezza di Zarg è anche la causa di molti problemi di scavo.
+
+=PAGE 79=
+La ricchezza del sottosuolo è dovuta ad una violenta attività vulcanica e tettonica che sconvolge il pianeta per otto mesi all'anno. Mentre ciò consente la rigenerazione della ricchezza sotterranea, distrugge nel contempo numerose strutture situate in superficie. Si crede che i resti di numerose città e civiltà perdute si trovino nelle viscere del pianeta, in cui furono inghiottite in seguito a tali sconvolgimenti naturali.
+
+=PAGE 80=
+RAPINE IN PIENO GIORNO
+
+La Banca di Zarg è stata oggetto
+di molti tentativi di rapina. La
+rapina di maggior successo fu quella
+intrapresa dal leggendario ladro di
+gioielli Bel F. Urtos.
+
+Indossando un travestimento e contando sulla sua prontezza di spirito, F. Urtos si spacciò per un ricercatore di guasti inviato dal Presidente della società Banche Interplanetarie SpA per controllare i sistemi di sicurezza.
+
+=PAGE 81=
+Fu talmente convincente che gli impiegati gli fecero fare una visita guidata, mostrandogli i sistemi di allarme e fornendogli i relativi numeri di codice.
+
+Calata la notte, il furfante tornò e fece buon uso delle informazioni ricevute. Quando gli impiegati aprirono la banca la mattina dopo, trovarono i sotterranei vuoti e il seguente messaggio:
+
+Non sono stato io. Sono stati Lucio Del Giorno & Rap Inan   ha, ha, ha, ha
+grazie per le pietre, babbei
+
+Bel F. Urtos
+
+=PAGE 82=
+IL CROLLO DEL '94
+
+Ricordato anche come Martedì Nero (da non confondere con il Martedì Nero in cui tutti i sistemi si bloccarono e un Fitarg venne poi licenziato per aver sottratto microchip dalle macchine. La giustificazione addotta: "Sono per la mia collezione", fu ritenuta inaccettabile), fu il giorno in cui la Banca venne completamente rasa al suolo quando una scavatrice 'Mostro', sfuggita al controllo degli scavatori, andò a sbattere contro le strutture sotterranee dell'edificio. Milioni di crediti andarono perduti e i ladri non furono mai presi, anche se per tutto il mese seguente nessun Grablin fu visto in posizione verticale.
+
+=PAGE 83=
+Antichi consigli sull'attività mineraria e suggerimenti per il giocatore.
+Le precedenti spedizioni minerarie sono spesso ritornate con testimontanze di quelli che sembrano essere graffiti incisi sulle pareti delle caverne da antichi minatori. L'apparente scopo di questi graffiti è di informare e consigliare gli eventuali minatori che vogliano seguire le orme dell'artista.
+I punti chiave sono:
+Se siete impazienti di divenire ricchi, potrete guadagnare di più scavando in gallerie piuttosto che in pozzi profondi.
+Usate i ponti con saggezza, in quanto essi non solo consentono di attraversare corsi d'acqua ma vi consentiranno anche di saltare più in alto e più lontano.
+
+=PAGE 84=
+Non esaurite tutte le vostre energie cercando di scavare attraverso l'impenetrabile, fate saltare il dannato ostacolo con gli esplosivi, ma fate attenzione a non allagarvi nel frattempo. Comunque, non potete aprirvi una via o salvataggio fuori della zona a suon di esplosivi.
+
+La sete di sangue ed uccisioni può consentirvi di spazzare via i vostri nemici, tuttavia la Banca di Zargan tratta in Zogs non in cadaveri, quindi cercate di perseguire le gemme non la vendetta.
+
+=PAGE 85=
+A parte questi utili suggerimenti, vi consigliamo di:
+
+- Salvare la partita ogni qualvolta avete completato una zona.
+
+- Vedente sempre i giolelli alla banca immediatamente, per incrementare al massimo la vostra ricchezza rispetto a quella del vostro avversario e per evitare il furto dei gioielli sottoterra.
+
+- Tenete sempre presente il valore di capitale di tutta l'attrezzatura. Quest'ultima può dimostrarsi estremamente utile come attività da scambiare o vendere per iniziare una nuova zona.

@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Federico Jordan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+NOTE: This MIT License applies only to the source code in this repository.
+
+The original "Diggers" game (1994) is © Millennium Interactive Ltd. The
+assets bundled under desktop/src/main/resources/ (graphics, audio, levels,
+fonts, book text) are derived from that original work and from the Mhatxotic
+Design fan remake; they are NOT covered by this MIT License and remain the
+property of their respective rights holders. They are redistributed in this
+repository for convenience under the same fan-project understanding as the
+upstream remake, and will be removed on request from any rights holder.
+
+Use of those assets is the responsibility of the end user.
+
+This project is an unofficial fan port with no affiliation with Millennium
+Interactive, Guerrilla Cambridge, Mhatxotic Design, or any of the original
+rights holders.

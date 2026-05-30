@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>${app.name}</string>
+    <key>CFBundleExecutable</key>
+    <string>${app.executable}</string>
+    <key>CFBundleIdentifier</key>
+    <string>${app.id}</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>${app.name}</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>${app.version}</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>${app.build}</string>
+
+    <!-- Bumped to 13.0 so we can rely on UILaunchScreen (iOS 13+) for the
+         modern fullscreen launch path. Without it iOS thinks the app is a
+         legacy iPhone-5-era binary and renders the OpenGL surface at
+         480×320 points in landscape, regardless of device. -->
+    <key>MinimumOSVersion</key>
+    <string>13.0</string>
+
+    <!-- Plist-only launch screen (no .storyboard needed). Its mere presence
+         tells iOS this is a modern app and unlocks the full native screen
+         resolution on every device — without it iPhone 15 Pro Max launches
+         at 480×320 points and the FitViewport's letterbox bands collapse
+         to ~80px each, forcing the touch overlay on top of the world. -->
+    <key>UILaunchScreen</key>
+    <dict/>
+
+    <!-- Landscape-only, matching Android's locked orientation. The game's
+         320x240 stage is FitViewport-ed; portrait would just letterbox a
+         tiny strip in the middle and waste the whole screen. -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UIRequiresFullScreen</key>
+    <true/>
+
+    <!-- Hide status bar so the FitViewport letterbox lines up against the
+         notch / dynamic island insets the same way it does on Android. -->
+    <key>UIStatusBarHidden</key>
+    <true/>
+    <key>UIViewControllerBasedStatusBarAppearance</key>
+    <false/>
+
+    <!-- App icon — points at Media.xcassets/AppIcon.appiconset compiled
+         into the bundle as Assets.car via xcrun actool (triggered by the
+         Media.xcassets <resource> entry in robovm.xml). Without
+         CFBundleIconName iOS still finds the catalog and uses the legacy
+         CFBundleIconFiles convention, but Apple recommends naming it
+         explicitly for the home-screen + Settings icons to be picked. -->
+    <key>CFBundleIcons</key>
+    <dict>
+        <key>CFBundlePrimaryIcon</key>
+        <dict>
+            <key>CFBundleIconName</key>
+            <string>AppIcon</string>
+        </dict>
+    </dict>
+    <key>CFBundleIcons~ipad</key>
+    <dict>
+        <key>CFBundlePrimaryIcon</key>
+        <dict>
+            <key>CFBundleIconName</key>
+            <string>AppIcon</string>
+        </dict>
+    </dict>
+
+    <!-- GL ES is the only renderer we use. -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>opengles-2</string>
+    </array>
+
+    <!-- App Transport Security: the game makes no HTTP calls, but if we add
+         a stats endpoint later this lets dev domains work without HTTPS. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+</dict>
+</plist>
